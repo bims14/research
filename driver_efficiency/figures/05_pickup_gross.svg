@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="505" viewBox="0 0 880 505" role="img">
+<title>Выручка и пробег на подачу</title><desc>Средняя выручка в группе смен · все даты · описательная связь</desc><rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, sans-serif" fill="#163544">
+<text x="32" y="34" font-size="23" font-weight="650">Выручка и пробег на подачу</text>
+<text x="32" y="60" font-size="13" fill="#4d6876">Средняя выручка в группе смен · все даты · описательная связь</text>
+<path d="M88 395.00 H830" stroke="#e4eae9"/><text x="79" y="399.00" font-size="11" text-anchor="end">0</text>
+<path d="M88 335.00 H830" stroke="#e4eae9"/><text x="79" y="339.00" font-size="11" text-anchor="end">2 289</text>
+<path d="M88 275.00 H830" stroke="#e4eae9"/><text x="79" y="279.00" font-size="11" text-anchor="end">4 579</text>
+<path d="M88 215.00 H830" stroke="#e4eae9"/><text x="79" y="219.00" font-size="11" text-anchor="end">6 868</text>
+<path d="M88 155.00 H830" stroke="#e4eae9"/><text x="79" y="159.00" font-size="11" text-anchor="end">9 157</text>
+<path d="M88 95.00 H830" stroke="#e4eae9"/><text x="79" y="99.00" font-size="11" text-anchor="end">11 446</text>
+<text x="88.00" y="417" font-size="11" text-anchor="middle">0.36</text>
+<text x="194.00" y="417" font-size="11" text-anchor="middle">6.95</text>
+<text x="300.00" y="417" font-size="11" text-anchor="middle">13.53</text>
+<text x="406.00" y="417" font-size="11" text-anchor="middle">20.12</text>
+<text x="512.00" y="417" font-size="11" text-anchor="middle">26.71</text>
+<text x="618.00" y="417" font-size="11" text-anchor="middle">33.29</text>
+<text x="724.00" y="417" font-size="11" text-anchor="middle">39.88</text>
+<text x="830.00" y="417" font-size="11" text-anchor="middle">46.46</text>
+<text x="459.0" y="441" font-size="13" text-anchor="middle">в среднем км подачи</text>
+<text x="24" y="245.0" transform="rotate(-90 24 245.0)" font-size="13" text-anchor="middle">₽ за смену</text>
+<polyline points="88.00,389.84 128.96,366.66 161.14,350.72 193.38,335.44 225.94,321.37 257.85,309.73 290.38,296.61 322.55,282.67 354.68,267.86 387.78,251.17 419.82,242.06 450.61,233.27 484.52,210.36 514.48,209.02 551.48,197.19 579.20,184.47 613.95,178.51 641.51,136.80 679.81,166.64 703.58,122.27 830.00,124.73" fill="none" stroke="#168078" stroke-width="2.5"/>
+<circle cx="88.00" cy="389.84" r="3" fill="#168078"><title>0.36: 196.91</title></circle>
+<circle cx="128.96" cy="366.66" r="3" fill="#168078"><title>2.91: 1 081</title></circle>
+<circle cx="161.14" cy="350.72" r="3" fill="#168078"><title>4.91: 1 689</title></circle>
+<circle cx="193.38" cy="335.44" r="3" fill="#168078"><title>6.91: 2 272</title></circle>
+<circle cx="225.94" cy="321.37" r="3" fill="#168078"><title>8.93: 2 809</title></circle>
+<circle cx="257.85" cy="309.73" r="3" fill="#168078"><title>10.92: 3 253</title></circle>
+<circle cx="290.38" cy="296.61" r="3" fill="#168078"><title>12.94: 3 754</title></circle>
+<circle cx="322.55" cy="282.67" r="3" fill="#168078"><title>14.94: 4 286</title></circle>
+<circle cx="354.68" cy="267.86" r="3" fill="#168078"><title>16.93: 4 851</title></circle>
+<circle cx="387.78" cy="251.17" r="3" fill="#168078"><title>18.99: 5 488</title></circle>
+<circle cx="419.82" cy="242.06" r="3" fill="#168078"><title>20.98: 5 835</title></circle>
+<circle cx="450.61" cy="233.27" r="3" fill="#168078"><title>22.89: 6 171</title></circle>
+<circle cx="484.52" cy="210.36" r="3" fill="#168078"><title>25: 7 045</title></circle>
+<circle cx="514.48" cy="209.02" r="3" fill="#168078"><title>26.86: 7 096</title></circle>
+<circle cx="551.48" cy="197.19" r="3" fill="#168078"><title>29.16: 7 547</title></circle>
+<circle cx="579.20" cy="184.47" r="3" fill="#168078"><title>30.88: 8 033</title></circle>
+<circle cx="613.95" cy="178.51" r="3" fill="#168078"><title>33.04: 8 260</title></circle>
+<circle cx="641.51" cy="136.80" r="3" fill="#168078"><title>34.75: 9 851</title></circle>
+<circle cx="679.81" cy="166.64" r="3" fill="#168078"><title>37.13: 8 713</title></circle>
+<circle cx="703.58" cy="122.27" r="3" fill="#168078"><title>38.61: 10 406</title></circle>
+<circle cx="830.00" cy="124.73" r="3" fill="#168078"><title>46.46: 10 312</title></circle>
+</g>
+</svg>

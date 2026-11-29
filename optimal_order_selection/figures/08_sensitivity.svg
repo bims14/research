@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="483" role="img" viewBox="0 0 920 483">
+<title>Чувствительность SMDP к условиям</title><desc>Возмущения относительно калиброванной среды · изменение к ближайшему в каждом режиме</desc><rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui,sans-serif" fill="#203645"><text x="34" y="38" font-weight="650" font-size="24">Чувствительность SMDP к условиям</text>
+<text x="34" y="65" font-size="13" fill="#536a77">Возмущения относительно калиброванной среды · изменение к ближайшему в каждом режиме</text>
+<path d="M345.87 98V424" stroke="#66818c" stroke-dasharray="4 4"/>
+<text x="232.00" y="129.77" text-anchor="end" font-size="12">cheap</text>
+<path d="M439.70 125.77H774.04" stroke="#08786d" stroke-width="3"/>
+<circle cx="606.87" cy="125.77" r="4.5" fill="#08786d"><title>59.03</title></circle>
+<text x="232.00" y="157.32" text-anchor="end" font-size="12">congestion</text>
+<path d="M311.48 153.32H632.78" stroke="#08786d" stroke-width="3"/>
+<circle cx="472.13" cy="153.32" r="4.5" fill="#08786d"><title>28.56</title></circle>
+<text x="232.00" y="184.86" text-anchor="end" font-size="12">costly</text>
+<path d="M281.49 180.86H618.56" stroke="#08786d" stroke-width="3"/>
+<circle cx="450.02" cy="180.86" r="4.5" fill="#08786d"><title>23.56</title></circle>
+<text x="232.00" y="212.41" text-anchor="end" font-size="12">fast_search</text>
+<path d="M345.20 208.41H695.85" stroke="#08786d" stroke-width="3"/>
+<circle cx="520.52" cy="208.41" r="4.5" fill="#08786d"><title>39.5</title></circle>
+<text x="232.00" y="239.95" text-anchor="end" font-size="12">free_market</text>
+<path d="M475.32 235.95H851.67" stroke="#08786d" stroke-width="3"/>
+<circle cx="663.49" cy="235.95" r="4.5" fill="#08786d"><title>71.83</title></circle>
+<text x="232.00" y="267.50" text-anchor="end" font-size="12">high_intensity</text>
+<path d="M439.26 263.50H824.35" stroke="#08786d" stroke-width="3"/>
+<circle cx="631.80" cy="263.50" r="4.5" fill="#08786d"><title>64.67</title></circle>
+<text x="232.00" y="295.05" text-anchor="end" font-size="12">high_win</text>
+<path d="M268.33 291.05H664.14" stroke="#08786d" stroke-width="3"/>
+<circle cx="466.24" cy="291.05" r="4.5" fill="#08786d"><title>27.22</title></circle>
+<text x="232.00" y="322.59" text-anchor="end" font-size="12">low_intensity</text>
+<path d="M435.80 318.59H757.06" stroke="#08786d" stroke-width="3"/>
+<circle cx="596.43" cy="318.59" r="4.5" fill="#08786d"><title>56.67</title></circle>
+<text x="232.00" y="350.14" text-anchor="end" font-size="12">low_win</text>
+<path d="M426.16 346.14H815.10" stroke="#08786d" stroke-width="3"/>
+<circle cx="620.63" cy="346.14" r="4.5" fill="#08786d"><title>62.14</title></circle>
+<text x="232.00" y="377.68" text-anchor="end" font-size="12">normal</text>
+<path d="M416.12 373.68H673.82" stroke="#08786d" stroke-width="3"/>
+<circle cx="544.97" cy="373.68" r="4.5" fill="#08786d"><title>45.03</title></circle>
+<text x="232.00" y="405.23" text-anchor="end" font-size="12">slow_search</text>
+<path d="M474.99 401.23H819.82" stroke="#08786d" stroke-width="3"/>
+<circle cx="647.40" cy="401.23" r="4.5" fill="#08786d"><title>68.19</title></circle>
+<text x="245.00" y="442.00" text-anchor="middle" font-size="11">-22.81</text>
+<text x="350.00" y="442.00" text-anchor="middle" font-size="11">0.93</text>
+<text x="455.00" y="442.00" text-anchor="middle" font-size="11">24.68</text>
+<text x="560.00" y="442.00" text-anchor="middle" font-size="11">48.43</text>
+<text x="665.00" y="442.00" text-anchor="middle" font-size="11">72.17</text>
+<text x="770.00" y="442.00" text-anchor="middle" font-size="11">95.92</text>
+<text x="875.00" y="442.00" text-anchor="middle" font-size="11">120</text>
+<text x="560.00" y="466.00" text-anchor="middle" font-size="13">разница выручки, ₽</text>
+</g>
+</svg>

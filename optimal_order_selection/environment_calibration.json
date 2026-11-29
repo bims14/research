@@ -1,0 +1,1462 @@
+{
+  "parameters": {
+    "step": 180,
+    "visibility": 0.18,
+    "winScale": 0.45,
+    "serviceScale": 1.2,
+    "reentry": 100
+  },
+  "loss": 0.3155467509329748,
+  "calibration_shifts": 36,
+  "seeds": [
+    311,
+    677
+  ],
+  "verified_stock_shift": "1644",
+  "numerical_checks": {
+    "one_mark_expected": 50,
+    "semi_markov_q": 70
+  },
+  "trials": [
+    {
+      "parameters": {
+        "step": 90,
+        "visibility": 0.4,
+        "winScale": 0.8,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 2.2700663464850535,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 1325
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 5.013888888888889
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 3.5578824868294365
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 4350.791666666667
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 12.583333333333334
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.013888888888888888
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 30,
+        "visibility": 0.4,
+        "winScale": 0.8,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 3.6271373353903273,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 1546.111111111111
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 6.083333333333333
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 4.087991967870136
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 5083.208333333333
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 13.777777777777779
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 60,
+        "visibility": 0.4,
+        "winScale": 0.8,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 2.8239738364795075,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 1425
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 5.388888888888889
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 3.673731095104067
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 4771.958333333333
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 13.166666666666666
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 120,
+        "visibility": 0.4,
+        "winScale": 0.8,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 1.765299587588994,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 1185.138888888889
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 4.791666666666667
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 3.0990096505929703
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 4066.3333333333335
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 11.36111111111111
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.027777777777777776
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 150,
+        "visibility": 0.4,
+        "winScale": 0.8,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 1.4912643393524228,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 1162.638888888889
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 4.430555555555555
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.911700233443353
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3827.7638888888887
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 10.583333333333334
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.013888888888888888
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.4,
+        "winScale": 0.8,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 1.1920609283762413,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 1082.638888888889
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 4.180555555555555
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.7434516041186168
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3550.777777777778
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 10
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.013888888888888888
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.8,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 0.6075284678612696,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 886.25
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.513888888888889
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.7558034141714765
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3160.7361111111113
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 8.875
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.32,
+        "winScale": 0.8,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 1.0016582492928525,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 1027.7777777777778
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.9583333333333335
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.6985977196204467
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3440.9166666666665
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 9.694444444444445
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.013888888888888888
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.45,
+        "winScale": 0.8,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 1.2802387059683056,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 1099.5833333333333
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 4.236111111111111
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.8154350257553316
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3701.3888888888887
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 10.041666666666666
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.013888888888888888
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.6,
+        "winScale": 0.8,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 1.4413505236030093,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 1119.0277777777778
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 4.458333333333333
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.7373330517042977
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3727.9861111111113
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 10.680555555555555
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.8,
+        "winScale": 0.8,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 1.4899087085999472,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 1172.0833333333333
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 4.486111111111111
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.4727964913667098
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3760.277777777778
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 11.51388888888889
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.013888888888888888
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 0.33621593878958533,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 776.25
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.1805555555555554
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.417255814613918
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2673.0833333333335
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 10.680555555555555
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.7,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 0.4902744329694788,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 839.4444444444445
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.4027777777777777
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.591535047444113
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2991.7638888888887
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 9.416666666666666
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 1,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 0.8684805608589163,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 935.2777777777778
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.8055555555555554
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 3.054312367339514
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3314.4166666666665
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 8.416666666666666
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.027777777777777776
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 1.25,
+        "serviceScale": 1,
+        "reentry": 45
+      },
+      "loss": 1.1649289779628835,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 1001.6666666666666
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 4.097222222222222
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 3.313110524073613
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3544.5833333333335
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 8.152777777777779
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.027777777777777776
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 0.8,
+        "reentry": 45
+      },
+      "loss": 0.4236438380241724,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 862.0833333333334
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.4583333333333335
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.447676767676781
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2441.347222222222
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 11.805555555555555
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 45
+      },
+      "loss": 0.31853915771603003,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 729.1666666666666
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 2.9166666666666665
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.2869333486378833
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2864.8611111111113
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 9.98611111111111
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 0
+      },
+      "loss": 0.3297245680120159,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 734.5833333333334
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 2.9722222222222223
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.349711126415661
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2926.9861111111113
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 10.180555555555555
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 30
+      },
+      "loss": 0.3181232670310833,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 732.0833333333334
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 2.9305555555555554
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.3288777930823286
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2880.0833333333335
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 10.027777777777779
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 60
+      },
+      "loss": 0.3205111510821108,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 729.1666666666666
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 2.9166666666666665
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.2869333486378833
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2864.8611111111113
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 9.902777777777779
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 100
+      },
+      "loss": 0.3155467509329748,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 730.8333333333334
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 2.8472222222222223
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.2637436542385916
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2876.4861111111113
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 9.61111111111111
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 160
+      },
+      "loss": 0.3228977271698355,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 722.6388888888889
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 2.8055555555555554
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.2026815177219095
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2849.9166666666665
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 9.333333333333334
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 30,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 100
+      },
+      "loss": 1.540527473507535,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 1025.6944444444443
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 4.222222222222222
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 4.020650087315345
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 4446.236111111111
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 14.041666666666666
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.027777777777777776
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 60,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 100
+      },
+      "loss": 1.0292047161678184,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 919.5833333333334
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.8472222222222223
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 3.6363902098809087
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3899.0694444444443
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 13.277777777777779
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.027777777777777776
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 90,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 100
+      },
+      "loss": 0.858078731550707,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 901.1111111111111
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.75
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 3.344969839852003
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3653.4166666666665
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 13
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.027777777777777776
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 120,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 100
+      },
+      "loss": 0.601704424501627,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 855.8333333333334
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.4166666666666665
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.9153357493409287
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3458.722222222222
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 11.097222222222221
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.027777777777777776
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 150,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 100
+      },
+      "loss": 0.3729947205520332,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 748.8888888888889
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.125
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.6479887485005555
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3053.222222222222
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 10.777777777777779
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.32,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 100
+      },
+      "loss": 0.3875588666717038,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 789.1666666666666
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 2.9444444444444446
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.1006468993706826
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3037.4444444444443
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 10.13888888888889
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.027777777777777776
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.45,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 100
+      },
+      "loss": 0.45161148735547973,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 788.8888888888889
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.138888888888889
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.5900450677844997
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3205.25
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 10.819444444444445
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.013888888888888888
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.6,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 100
+      },
+      "loss": 0.5562923110361311,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 824.4444444444445
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.2777777777777777
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.235732323232311
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3364.625
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 10.569444444444445
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.013888888888888888
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.8,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 100
+      },
+      "loss": 0.6708866870331673,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 891.1111111111111
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.4583333333333335
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.197727272727258
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3480.0694444444443
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 11.26388888888889
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.013888888888888888
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.7,
+        "serviceScale": 1.2,
+        "reentry": 100
+      },
+      "loss": 0.42451495611987505,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 781.6666666666666
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.0416666666666665
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.422223752678275
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3198.5694444444443
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 8.75
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 1,
+        "serviceScale": 1.2,
+        "reentry": 100
+      },
+      "loss": 0.5946885226748456,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 794.7222222222222
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.1666666666666665
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.8887767829812776
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3400.4861111111113
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 7.736111111111111
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.027777777777777776
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 1.25,
+        "serviceScale": 1.2,
+        "reentry": 100
+      },
+      "loss": 0.7880193032999068,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 851.6666666666666
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.486111111111111
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.997149393759217
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 3571.75
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 7.5
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.027777777777777776
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 0.8,
+        "reentry": 100
+      },
+      "loss": 0.41394916909285717,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 847.0833333333334
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.4444444444444446
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.439482323232337
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2398.9444444444443
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 11.5
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1,
+        "reentry": 100
+      },
+      "loss": 0.31636759351292076,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 772.3611111111111
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 3.0972222222222223
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.4075335923916956
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2647.972222222222
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 10.222222222222221
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 0
+      },
+      "loss": 0.3297245680120159,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 734.5833333333334
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 2.9722222222222223
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.349711126415661
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2926.9861111111113
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 10.180555555555555
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 30
+      },
+      "loss": 0.3181232670310833,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 732.0833333333334
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 2.9305555555555554
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.3288777930823286
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2880.0833333333335
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 10.027777777777779
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 60
+      },
+      "loss": 0.3205111510821108,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 729.1666666666666
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 2.9166666666666665
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.2869333486378833
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2864.8611111111113
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 9.902777777777779
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    },
+    {
+      "parameters": {
+        "step": 180,
+        "visibility": 0.18,
+        "winScale": 0.45,
+        "serviceScale": 1.2,
+        "reentry": 160
+      },
+      "loss": 0.3228977271698355,
+      "metrics": {
+        "gross": {
+          "actual": 791.9444444444445,
+          "simulated": 722.6388888888889
+        },
+        "rides": {
+          "actual": 2.4444444444444446,
+          "simulated": 2.8055555555555554
+        },
+        "pickup": {
+          "actual": 2.557499999999999,
+          "simulated": 2.2026815177219095
+        },
+        "drive": {
+          "actual": 2343.5555555555557,
+          "simulated": 2849.9166666666665
+        },
+        "bids": {
+          "actual": 12.583333333333334,
+          "simulated": 9.333333333333334
+        },
+        "zero": {
+          "actual": 0.2222222222222222,
+          "simulated": 0.041666666666666664
+        }
+      }
+    }
+  ]
+}

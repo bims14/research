@@ -1,0 +1,24 @@
+{
+  "shifts": {
+    "validation": 339,
+    "test": 643
+  },
+  "paired_runs": {
+    "validation": 1017,
+    "test": 1929
+  },
+  "engine_sha256": "871d28fc2b80f0c0dfe5c42feef8591896406977230ed7666d97b3a93dfdc876",
+  "driving_time_bounded": true,
+  "competing_after_bid_reverified_by_fixture": true,
+  "source_bytes": {
+    "bids.csv": 35520588,
+    "feed_snapshots.csv": 3367100778,
+    "orders.csv": 100769658,
+    "shifts.csv": 2033243,
+    "smart_notifications.csv": 84150824,
+    "zone_demand.csv": 2324483,
+    "zone_distances.csv": 36452
+  },
+  "alternative_comparisons_after_failed_gate": 0,
+  "figures": 10
+}

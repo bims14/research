@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" role="img" viewBox="0 0 920 540">
+<title>Граница Парето · Время работы, с</title><desc>Тестовый фронт иллюстративен; выбранные варианты фиксируются на валидации</desc><rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui,sans-serif" fill="#203645"><text x="34" y="38" font-weight="650" font-size="24">Граница Парето · Время работы, с</text>
+<text x="34" y="65" font-size="13" fill="#536a77">Тестовый фронт иллюстративен; выбранные варианты фиксируются на валидации</text>
+<path d="M109 412.00H876" stroke="#e0e8eb"/>
+<text x="99.00" y="416.00" text-anchor="end" font-size="11">675</text>
+<path d="M109 349.60H876" stroke="#e0e8eb"/>
+<text x="99.00" y="353.60" text-anchor="end" font-size="11">713</text>
+<path d="M109 287.20H876" stroke="#e0e8eb"/>
+<text x="99.00" y="291.20" text-anchor="end" font-size="11">752</text>
+<path d="M109 224.80H876" stroke="#e0e8eb"/>
+<text x="99.00" y="228.80" text-anchor="end" font-size="11">790</text>
+<path d="M109 162.40H876" stroke="#e0e8eb"/>
+<text x="99.00" y="166.40" text-anchor="end" font-size="11">829</text>
+<path d="M109 100.00H876" stroke="#e0e8eb"/>
+<text x="99.00" y="104.00" text-anchor="end" font-size="11">867</text>
+<text x="109.00" y="437.00" text-anchor="middle" font-size="11">6 267</text>
+<text x="218.57" y="437.00" text-anchor="middle" font-size="11">6 336</text>
+<text x="328.14" y="437.00" text-anchor="middle" font-size="11">6 405</text>
+<text x="437.71" y="437.00" text-anchor="middle" font-size="11">6 475</text>
+<text x="547.29" y="437.00" text-anchor="middle" font-size="11">6 544</text>
+<text x="656.86" y="437.00" text-anchor="middle" font-size="11">6 613</text>
+<text x="766.43" y="437.00" text-anchor="middle" font-size="11">6 683</text>
+<text x="876.00" y="437.00" text-anchor="middle" font-size="11">6 752</text>
+<text x="492.50" y="465.00" text-anchor="middle" font-size="13">Время работы, с</text>
+<text x="22" y="256.0" text-anchor="middle" transform="rotate(-90 22 256.0)">выручка, ₽</text>
+<circle cx="876.00" cy="166.99" r="3" fill="#08786d"><title>6 752, 826</title></circle>
+<circle cx="876.00" cy="263.63" r="3" fill="#08786d"><title>6 752, 766</title></circle>
+<circle cx="876.00" cy="123.11" r="3" fill="#08786d"><title>6 752, 853</title></circle>
+<circle cx="876.00" cy="412.00" r="3" fill="#08786d"><title>6 752, 675</title></circle>
+<circle cx="876.00" cy="190.49" r="3" fill="#08786d"><title>6 752, 811</title></circle>
+<circle cx="876.00" cy="172.24" r="3" fill="#08786d"><title>6 752, 823</title></circle>
+<circle cx="876.00" cy="229.21" r="3" fill="#08786d"><title>6 752, 788</title></circle>
+<circle cx="876.00" cy="221.02" r="3" fill="#08786d"><title>6 752, 793</title></circle>
+<circle cx="876.00" cy="152.46" r="3" fill="#08786d"><title>6 752, 835</title></circle>
+<circle cx="109.00" cy="166.13" r="3" fill="#08786d"><title>6 267, 826</title></circle>
+<circle cx="876.00" cy="184.67" r="3" fill="#08786d"><title>6 752, 815</title></circle>
+<circle cx="876.00" cy="174.05" r="3" fill="#08786d"><title>6 752, 822</title></circle>
+<circle cx="876.00" cy="167.48" r="3" fill="#08786d"><title>6 752, 826</title></circle>
+<circle cx="109" cy="503" r="4" fill="#08786d"/>
+<text x="118.00" y="507.00" text-anchor="start" font-size="12">Все политики</text>
+<circle cx="876.00" cy="123.11" r="3" fill="#526fba"><title>6 752, 853</title></circle>
+<circle cx="109.00" cy="166.13" r="3" fill="#526fba"><title>6 267, 826</title></circle>
+<circle cx="229" cy="503" r="4" fill="#526fba"/>
+<text x="238.00" y="507.00" text-anchor="start" font-size="12">Фронт</text>
+<circle cx="876.00" cy="263.63" r="3" fill="#b96437"><title>6 752, 766</title></circle>
+<circle cx="324" cy="503" r="4" fill="#b96437"/>
+<text x="333.00" y="507.00" text-anchor="start" font-size="12">Ближайший</text>
+</g>
+</svg>

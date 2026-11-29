@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="543" role="img" viewBox="0 0 920 543">
+<title>Стратегии и разница в выручке</title><desc>Тест · 120 смен × 6 seed · эффект к ближайшему; одна смена на водителя</desc><rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui,sans-serif" fill="#203645"><text x="34" y="38" font-weight="650" font-size="24">Стратегии и разница в выручке</text>
+<text x="34" y="65" font-size="13" fill="#536a77">Тест · 120 смен × 6 seed · эффект к ближайшему; одна смена на водителя</text>
+<path d="M585.74 98V484" stroke="#66818c" stroke-dasharray="4 4"/>
+<text x="232.00" y="129.96" text-anchor="end" font-size="12">dynamic85</text>
+<path d="M655.48 125.96H794.02" stroke="#08786d" stroke-width="3"/>
+<circle cx="724.75" cy="125.96" r="4.5" fill="#08786d"><title>59.5</title></circle>
+<text x="232.00" y="157.88" text-anchor="end" font-size="12">nearest</text>
+<path d="M585.74 153.88H585.74" stroke="#08786d" stroke-width="3"/>
+<circle cx="585.74" cy="153.88" r="4.5" fill="#08786d"><title>0</title></circle>
+<text x="232.00" y="185.81" text-anchor="end" font-size="12">rate</text>
+<path d="M724.06 181.81H851.67" stroke="#08786d" stroke-width="3"/>
+<circle cx="787.86" cy="181.81" r="4.5" fill="#08786d"><title>86.51</title></circle>
+<text x="232.00" y="213.73" text-anchor="end" font-size="12">reservation</text>
+<path d="M268.33 209.73H476.33" stroke="#b96437" stroke-width="3"/>
+<circle cx="372.33" cy="209.73" r="4.5" fill="#b96437"><title>-91.35</title></circle>
+<text x="232.00" y="241.65" text-anchor="end" font-size="12">smdp</text>
+<path d="M622.86 237.65H759.02" stroke="#08786d" stroke-width="3"/>
+<circle cx="690.94" cy="237.65" r="4.5" fill="#08786d"><title>45.03</title></circle>
+<text x="232.00" y="269.58" text-anchor="end" font-size="12">smdp_bids_5</text>
+<path d="M648.11 265.58H786.27" stroke="#08786d" stroke-width="3"/>
+<circle cx="717.19" cy="265.58" r="4.5" fill="#08786d"><title>56.26</title></circle>
+<text x="232.00" y="297.50" text-anchor="end" font-size="12">smdp_bids_50</text>
+<path d="M549.15 293.50H721.36" stroke="#08786d" stroke-width="3"/>
+<circle cx="635.26" cy="293.50" r="4.5" fill="#08786d"><title>21.19</title></circle>
+<text x="232.00" y="325.42" text-anchor="end" font-size="12">smdp_drive_7</text>
+<path d="M576.06 321.42H718.02" stroke="#08786d" stroke-width="3"/>
+<circle cx="647.04" cy="321.42" r="4.5" fill="#08786d"><title>26.24</title></circle>
+<text x="232.00" y="353.35" text-anchor="end" font-size="12">smdp_gross</text>
+<path d="M675.09 349.35H816.20" stroke="#08786d" stroke-width="3"/>
+<circle cx="745.65" cy="349.35" r="4.5" fill="#08786d"><title>68.44</title></circle>
+<text x="232.00" y="381.27" text-anchor="end" font-size="12">smdp_line_0.5</text>
+<path d="M654.05 377.27H797.91" stroke="#08786d" stroke-width="3"/>
+<circle cx="725.98" cy="377.27" r="4.5" fill="#08786d"><title>60.03</title></circle>
+<text x="232.00" y="409.19" text-anchor="end" font-size="12">smdp_pickup_120</text>
+<path d="M626.23 405.19H772.39" stroke="#08786d" stroke-width="3"/>
+<circle cx="699.31" cy="405.19" r="4.5" fill="#08786d"><title>48.61</title></circle>
+<text x="232.00" y="437.12" text-anchor="end" font-size="12">smdp_pickup_65</text>
+<path d="M643.24 433.12H785.95" stroke="#08786d" stroke-width="3"/>
+<circle cx="714.59" cy="433.12" r="4.5" fill="#08786d"><title>55.15</title></circle>
+<text x="232.00" y="465.04" text-anchor="end" font-size="12">static700</text>
+<path d="M651.74 461.04H796.33" stroke="#08786d" stroke-width="3"/>
+<circle cx="724.04" cy="461.04" r="4.5" fill="#08786d"><title>59.19</title></circle>
+<text x="245.00" y="502.00" text-anchor="middle" font-size="11">-146</text>
+<text x="350.00" y="502.00" text-anchor="middle" font-size="11">-101</text>
+<text x="455.00" y="502.00" text-anchor="middle" font-size="11">-55.96</text>
+<text x="560.00" y="502.00" text-anchor="middle" font-size="11">-11.02</text>
+<text x="665.00" y="502.00" text-anchor="middle" font-size="11">33.93</text>
+<text x="770.00" y="502.00" text-anchor="middle" font-size="11">78.87</text>
+<text x="875.00" y="502.00" text-anchor="middle" font-size="11">124</text>
+<text x="560.00" y="526.00" text-anchor="middle" font-size="13">разница, ₽ за смену</text>
+</g>
+</svg>

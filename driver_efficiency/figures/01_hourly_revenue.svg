@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="505" viewBox="0 0 880 505" role="img">
+<title>Выручка за час смены</title><desc>35 705 смен · выручка по завершениям внутри смены · правая группа ≥ 2 000 ₽/ч</desc><rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, sans-serif" fill="#163544">
+<text x="32" y="34" font-size="23" font-weight="650">Выручка за час смены</text>
+<text x="32" y="60" font-size="13" fill="#4d6876">35 705 смен · выручка по завершениям внутри смены · правая группа ≥ 2 000 ₽/ч</text>
+<path d="M88 395.00 H830" stroke="#e4eae9"/><text x="79" y="399.00" font-size="11" text-anchor="end">0</text>
+<path d="M88 335.00 H830" stroke="#e4eae9"/><text x="79" y="339.00" font-size="11" text-anchor="end">3 007</text>
+<path d="M88 275.00 H830" stroke="#e4eae9"/><text x="79" y="279.00" font-size="11" text-anchor="end">6 013</text>
+<path d="M88 215.00 H830" stroke="#e4eae9"/><text x="79" y="219.00" font-size="11" text-anchor="end">9 020</text>
+<path d="M88 155.00 H830" stroke="#e4eae9"/><text x="79" y="159.00" font-size="11" text-anchor="end">12 027</text>
+<path d="M88 95.00 H830" stroke="#e4eae9"/><text x="79" y="99.00" font-size="11" text-anchor="end">15 034</text>
+<text x="88.00" y="417" font-size="11" text-anchor="middle">-0.6</text>
+<text x="194.00" y="417" font-size="11" text-anchor="middle">285.29</text>
+<text x="300.00" y="417" font-size="11" text-anchor="middle">571.17</text>
+<text x="406.00" y="417" font-size="11" text-anchor="middle">857.06</text>
+<text x="512.00" y="417" font-size="11" text-anchor="middle">1 143</text>
+<text x="618.00" y="417" font-size="11" text-anchor="middle">1 429</text>
+<text x="724.00" y="417" font-size="11" text-anchor="middle">1 715</text>
+<text x="830.00" y="417" font-size="11" text-anchor="middle">2 001</text>
+<text x="459.0" y="441" font-size="13" text-anchor="middle">₽/ч</text>
+<text x="24" y="245.0" transform="rotate(-90 24 245.0)" font-size="13" text-anchor="middle">смен</text>
+<rect x="81.71" y="122.27" width="13.03" height="272.73" fill="#168078"><title>0: 13 667</title></rect>
+<rect x="100.25" y="392.88" width="13.03" height="2.12" fill="#168078"><title>50: 106</title></rect>
+<rect x="118.79" y="390.23" width="13.03" height="4.77" fill="#168078"><title>100: 239</title></rect>
+<rect x="137.32" y="386.20" width="13.03" height="8.80" fill="#168078"><title>150: 441</title></rect>
+<rect x="155.86" y="382.29" width="13.03" height="12.71" fill="#168078"><title>200: 637</title></rect>
+<rect x="174.40" y="379.43" width="13.03" height="15.57" fill="#168078"><title>250: 780</title></rect>
+<rect x="192.94" y="375.42" width="13.03" height="19.58" fill="#168078"><title>300: 981</title></rect>
+<rect x="211.48" y="371.97" width="13.03" height="23.03" fill="#168078"><title>350: 1 154</title></rect>
+<rect x="230.02" y="369.18" width="13.03" height="25.82" fill="#168078"><title>400: 1 294</title></rect>
+<rect x="248.56" y="365.15" width="13.03" height="29.85" fill="#168078"><title>450: 1 496</title></rect>
+<rect x="267.10" y="364.27" width="13.03" height="30.73" fill="#168078"><title>500: 1 540</title></rect>
+<rect x="285.63" y="362.07" width="13.03" height="32.93" fill="#168078"><title>550: 1 650</title></rect>
+<rect x="304.17" y="362.79" width="13.03" height="32.21" fill="#168078"><title>600: 1 614</title></rect>
+<rect x="322.71" y="363.51" width="13.03" height="31.49" fill="#168078"><title>650: 1 578</title></rect>
+<rect x="341.25" y="362.03" width="13.03" height="32.97" fill="#168078"><title>700: 1 652</title></rect>
+<rect x="359.79" y="366.24" width="13.03" height="28.76" fill="#168078"><title>750: 1 441</title></rect>
+<rect x="378.33" y="370.89" width="13.03" height="24.11" fill="#168078"><title>800: 1 208</title></rect>
+<rect x="396.87" y="373.03" width="13.03" height="21.97" fill="#168078"><title>850: 1 101</title></rect>
+<rect x="415.41" y="377.86" width="13.03" height="17.14" fill="#168078"><title>900: 859</title></rect>
+<rect x="433.95" y="382.69" width="13.03" height="12.31" fill="#168078"><title>950: 617</title></rect>
+<rect x="452.48" y="385.40" width="13.03" height="9.60" fill="#168078"><title>1 000: 481</title></rect>
+<rect x="471.02" y="388.43" width="13.03" height="6.57" fill="#168078"><title>1 050: 329</title></rect>
+<rect x="489.56" y="390.47" width="13.03" height="4.53" fill="#168078"><title>1 100: 227</title></rect>
+<rect x="508.10" y="391.29" width="13.03" height="3.71" fill="#168078"><title>1 150: 186</title></rect>
+<rect x="526.64" y="392.31" width="13.03" height="2.69" fill="#168078"><title>1 200: 135</title></rect>
+<rect x="545.18" y="393.74" width="13.03" height="1.26" fill="#168078"><title>1 250: 63</title></rect>
+<rect x="563.72" y="393.90" width="13.03" height="1.10" fill="#168078"><title>1 300: 55</title></rect>
+<rect x="582.26" y="394.26" width="13.03" height="0.74" fill="#168078"><title>1 350: 37</title></rect>
+<rect x="600.80" y="394.34" width="13.03" height="0.66" fill="#168078"><title>1 400: 33</title></rect>
+<rect x="619.33" y="394.48" width="13.03" height="0.52" fill="#168078"><title>1 450: 26</title></rect>
+<rect x="637.87" y="394.82" width="13.03" height="0.18" fill="#168078"><title>1 500: 9</title></rect>
+<rect x="656.41" y="394.66" width="13.03" height="0.34" fill="#168078"><title>1 550: 17</title></rect>
+<rect x="674.95" y="394.82" width="13.03" height="0.18" fill="#168078"><title>1 600: 9</title></rect>
+<rect x="693.49" y="394.82" width="13.03" height="0.18" fill="#168078"><title>1 650: 9</title></rect>
+<rect x="712.03" y="394.88" width="13.03" height="0.12" fill="#168078"><title>1 700: 6</title></rect>
+<rect x="730.57" y="394.92" width="13.03" height="0.08" fill="#168078"><title>1 750: 4</title></rect>
+<rect x="749.11" y="394.92" width="13.03" height="0.08" fill="#168078"><title>1 800: 4</title></rect>
+<rect x="767.65" y="394.96" width="13.03" height="0.04" fill="#168078"><title>1 850: 2</title></rect>
+<rect x="786.18" y="394.92" width="13.03" height="0.08" fill="#168078"><title>1 900: 4</title></rect>
+<rect x="804.72" y="394.96" width="13.03" height="0.04" fill="#168078"><title>1 950: 2</title></rect>
+<rect x="823.26" y="394.76" width="13.03" height="0.24" fill="#168078"><title>2 000: 12</title></rect>
+</g>
+</svg>

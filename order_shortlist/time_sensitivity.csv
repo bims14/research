@@ -1,0 +1,13 @@
+model,seconds_per_card,seconds_to_open_full_feed,mean_seconds_saved_per_shift
+compare_full_lists,0.5,0,30.457231726283048
+compare_full_lists,0.5,2,29.493001555209954
+compare_full_lists,1,0,60.914463452566096
+compare_full_lists,1,2,59.950233281493
+compare_full_lists,2,0,121.82892690513219
+compare_full_lists,2,2,120.8646967340591
+scan_to_historical_choice,0.5,0,-0.5808709175738724
+scan_to_historical_choice,0.5,2,-1.5451010886469674
+scan_to_historical_choice,1,0,-1.1617418351477449
+scan_to_historical_choice,1,2,-2.12597200622084
+scan_to_historical_choice,2,0,-2.3234836702954897
+scan_to_historical_choice,2,2,-3.2877138413685847

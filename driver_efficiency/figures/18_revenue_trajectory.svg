@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="505" viewBox="0 0 880 505" role="img">
+<title>Накопленная выручка смены</title><desc>В каждой точке только смены, продолжавшиеся как минимум до этого времени · состав группы меняется</desc><rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, sans-serif" fill="#163544">
+<text x="32" y="34" font-size="23" font-weight="650">Накопленная выручка смены</text>
+<text x="32" y="60" font-size="13" fill="#4d6876">В каждой точке только смены, продолжавшиеся как минимум до этого времени · состав группы меняется</text>
+<path d="M88 395.00 H830" stroke="#e4eae9"/><text x="79" y="399.00" font-size="11" text-anchor="end">0</text>
+<path d="M88 335.00 H830" stroke="#e4eae9"/><text x="79" y="339.00" font-size="11" text-anchor="end">555.3</text>
+<path d="M88 275.00 H830" stroke="#e4eae9"/><text x="79" y="279.00" font-size="11" text-anchor="end">1 111</text>
+<path d="M88 215.00 H830" stroke="#e4eae9"/><text x="79" y="219.00" font-size="11" text-anchor="end">1 666</text>
+<path d="M88 155.00 H830" stroke="#e4eae9"/><text x="79" y="159.00" font-size="11" text-anchor="end">2 221</text>
+<path d="M88 95.00 H830" stroke="#e4eae9"/><text x="79" y="99.00" font-size="11" text-anchor="end">2 777</text>
+<text x="88.00" y="417" font-size="11" text-anchor="middle">0</text>
+<text x="194.00" y="417" font-size="11" text-anchor="middle">34.29</text>
+<text x="300.00" y="417" font-size="11" text-anchor="middle">68.57</text>
+<text x="406.00" y="417" font-size="11" text-anchor="middle">102.86</text>
+<text x="512.00" y="417" font-size="11" text-anchor="middle">137.14</text>
+<text x="618.00" y="417" font-size="11" text-anchor="middle">171.43</text>
+<text x="724.00" y="417" font-size="11" text-anchor="middle">205.71</text>
+<text x="830.00" y="417" font-size="11" text-anchor="middle">240</text>
+<text x="459.0" y="441" font-size="13" text-anchor="middle">минут от старта</text>
+<text x="24" y="245.0" transform="rotate(-90 24 245.0)" font-size="13" text-anchor="middle">средняя выручка, ₽</text>
+<polyline points="88.00,395.00 134.38,392.84 180.75,378.83 227.12,362.10 273.50,344.10 319.88,325.50 366.25,307.23 412.62,288.55 459.00,269.91 551.75,232.97 644.50,195.75 830.00,122.27" fill="none" stroke="#168078" stroke-width="2.5"/>
+<circle cx="88.00" cy="395.00" r="3" fill="#168078"><title>0: 0</title></circle>
+<circle cx="134.38" cy="392.84" r="3" fill="#168078"><title>15: 19.99</title></circle>
+<circle cx="180.75" cy="378.83" r="3" fill="#168078"><title>30: 149.65</title></circle>
+<circle cx="227.12" cy="362.10" r="3" fill="#168078"><title>45: 304.53</title></circle>
+<circle cx="273.50" cy="344.10" r="3" fill="#168078"><title>60: 471.05</title></circle>
+<circle cx="319.88" cy="325.50" r="3" fill="#168078"><title>75: 643.19</title></circle>
+<circle cx="366.25" cy="307.23" r="3" fill="#168078"><title>90: 812.35</title></circle>
+<circle cx="412.62" cy="288.55" r="3" fill="#168078"><title>105: 985.19</title></circle>
+<circle cx="459.00" cy="269.91" r="3" fill="#168078"><title>120: 1 158</title></circle>
+<circle cx="551.75" cy="232.97" r="3" fill="#168078"><title>150: 1 500</title></circle>
+<circle cx="644.50" cy="195.75" r="3" fill="#168078"><title>180: 1 844</title></circle>
+<circle cx="830.00" cy="122.27" r="3" fill="#168078"><title>240: 2 524</title></circle>
+</g>
+</svg>

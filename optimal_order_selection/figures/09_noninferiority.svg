@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="513" role="img" viewBox="0 0 920 513">
+<title>Строгая граница сохранения выручки</title><desc>Нижняя односторонняя 95% граница и оценка разницы по валовой выручке. Решение после Холма в CSV.</desc><rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui,sans-serif" fill="#203645"><text x="34" y="38" font-weight="650" font-size="24">Строгая граница сохранения выручки</text>
+<text x="34" y="65" font-size="13" fill="#536a77">Нижняя односторонняя 95% граница и оценка разницы по валовой выручке. Решение после Холма в CSV.</text>
+<path d="M617.18 98V454" stroke="#66818c" stroke-dasharray="4 4"/>
+<text x="232.00" y="129.88" text-anchor="end" font-size="12">dynamic85</text>
+<path d="M711.00 125.88H778.45" stroke="#08786d" stroke-width="3"/>
+<circle cx="778.45" cy="125.88" r="4.5" fill="#08786d"><title>59.5</title></circle>
+<text x="232.00" y="157.62" text-anchor="end" font-size="12">rate</text>
+<path d="M789.54 153.62H851.67" stroke="#08786d" stroke-width="3"/>
+<circle cx="851.67" cy="153.62" r="4.5" fill="#08786d"><title>86.51</title></circle>
+<text x="232.00" y="185.38" text-anchor="end" font-size="12">reservation</text>
+<path d="M268.33 181.38H369.59" stroke="#b96437" stroke-width="3"/>
+<circle cx="369.59" cy="181.38" r="4.5" fill="#b96437"><title>-91.35</title></circle>
+<text x="232.00" y="213.12" text-anchor="end" font-size="12">smdp</text>
+<path d="M672.94 209.12H739.22" stroke="#08786d" stroke-width="3"/>
+<circle cx="739.22" cy="209.12" r="4.5" fill="#08786d"><title>45.03</title></circle>
+<text x="232.00" y="240.88" text-anchor="end" font-size="12">smdp_bids_5</text>
+<path d="M702.41 236.88H769.68" stroke="#08786d" stroke-width="3"/>
+<circle cx="769.68" cy="236.88" r="4.5" fill="#08786d"><title>56.26</title></circle>
+<text x="232.00" y="268.62" text-anchor="end" font-size="12">smdp_bids_50</text>
+<path d="M590.79 264.62H674.62" stroke="#08786d" stroke-width="3"/>
+<circle cx="674.62" cy="264.62" r="4.5" fill="#08786d"><title>21.19</title></circle>
+<text x="232.00" y="296.38" text-anchor="end" font-size="12">smdp_drive_7</text>
+<path d="M619.18 292.38H688.29" stroke="#08786d" stroke-width="3"/>
+<circle cx="688.29" cy="292.38" r="4.5" fill="#08786d"><title>26.24</title></circle>
+<text x="232.00" y="324.12" text-anchor="end" font-size="12">smdp_gross</text>
+<path d="M734.00 320.12H802.69" stroke="#08786d" stroke-width="3"/>
+<circle cx="802.69" cy="320.12" r="4.5" fill="#08786d"><title>68.44</title></circle>
+<text x="232.00" y="351.88" text-anchor="end" font-size="12">smdp_line_0.5</text>
+<path d="M709.84 347.88H779.88" stroke="#08786d" stroke-width="3"/>
+<circle cx="779.88" cy="347.88" r="4.5" fill="#08786d"><title>60.03</title></circle>
+<text x="232.00" y="379.62" text-anchor="end" font-size="12">smdp_pickup_120</text>
+<path d="M677.78 375.62H748.93" stroke="#08786d" stroke-width="3"/>
+<circle cx="748.93" cy="375.62" r="4.5" fill="#08786d"><title>48.61</title></circle>
+<text x="232.00" y="407.38" text-anchor="end" font-size="12">smdp_pickup_65</text>
+<path d="M697.19 403.38H766.66" stroke="#08786d" stroke-width="3"/>
+<circle cx="766.66" cy="403.38" r="4.5" fill="#08786d"><title>55.15</title></circle>
+<text x="232.00" y="435.12" text-anchor="end" font-size="12">static700</text>
+<path d="M707.23 431.12H777.62" stroke="#08786d" stroke-width="3"/>
+<circle cx="777.62" cy="431.12" r="4.5" fill="#08786d"><title>59.19</title></circle>
+<text x="245.00" y="472.00" text-anchor="middle" font-size="11">-137</text>
+<text x="350.00" y="472.00" text-anchor="middle" font-size="11">-98.57</text>
+<text x="455.00" y="472.00" text-anchor="middle" font-size="11">-59.83</text>
+<text x="560.00" y="472.00" text-anchor="middle" font-size="11">-21.1</text>
+<text x="665.00" y="472.00" text-anchor="middle" font-size="11">17.64</text>
+<text x="770.00" y="472.00" text-anchor="middle" font-size="11">56.38</text>
+<text x="875.00" y="472.00" text-anchor="middle" font-size="11">95.12</text>
+<text x="560.00" y="496.00" text-anchor="middle" font-size="13">R политики − R ближайшего, ₽</text>
+</g>
+</svg>

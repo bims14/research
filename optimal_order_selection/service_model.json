@@ -1,0 +1,31 @@
+{
+  "pickup_speed_kmh": 16.466138401956787,
+  "ride_scale_by_upper_bound_sec": [
+    [
+      360,
+      1.2406709332583163,
+      13656
+    ],
+    [
+      900,
+      1.0421836228287842,
+      43009
+    ],
+    [
+      1200,
+      1.0127186331007987,
+      11890
+    ],
+    [
+      1000000,
+      0.9902151192080002,
+      8866
+    ]
+  ],
+  "win_response_delay_median": 6,
+  "training_duration_n": 78366,
+  "loss_hold_s": 15,
+  "abort_hold_s": 60,
+  "observed_loss_end": false,
+  "observed_abort_end": false
+}

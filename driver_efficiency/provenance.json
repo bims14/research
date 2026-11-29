@@ -1,0 +1,19 @@
+{
+  "input_bytes": {
+    "bids.csv": 35520588,
+    "feed_snapshots.csv": 3367100778,
+    "orders.csv": 100769658,
+    "shifts.csv": 2033243,
+    "smart_notifications.csv": 84150824,
+    "zone_demand.csv": 2324483,
+    "zone_distances.csv": 36452
+  },
+  "engine_sha256": "871d28fc2b80f0c0dfe5c42feef8591896406977230ed7666d97b3a93dfdc876",
+  "python": "3.12.3",
+  "sqlite": "3.45.1",
+  "simulation_pair_records": {
+    "simulation_runs.csv": 2760,
+    "simulation_extended.csv": 2040
+  },
+  "study_seed": 247
+}

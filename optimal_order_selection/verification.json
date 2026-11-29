@@ -1,0 +1,54 @@
+{
+  "separate_time_cohorts": {
+    "validation": 36,
+    "test": 120
+  },
+  "paired_cohorts": 63,
+  "paired_outcomes": 27360,
+  "factorial_runs": 7680,
+  "independent_driver_clusters_main": 120,
+  "engine_sha256": "871d28fc2b80f0c0dfe5c42feef8591896406977230ed7666d97b3a93dfdc876",
+  "source_bytes": {
+    "bids.csv": 35520588,
+    "feed_snapshots.csv": 3367100778,
+    "orders.csv": 100769658,
+    "shifts.csv": 2033243,
+    "smart_notifications.csv": 84150824,
+    "zone_demand.csv": 2324483,
+    "zone_distances.csv": 36452
+  },
+  "computed_csv_sizes": {
+    "arrival_validation": 6,
+    "bid_calibration": 10,
+    "bid_probability_metrics": 16,
+    "bid_support": 2,
+    "competing_wait": 121,
+    "count_pit": 20,
+    "environment_holdout": 12,
+    "interarrival_empirical": 68,
+    "leave_one_day_out": 52,
+    "mark_contexts": 301,
+    "mark_validation": 2,
+    "noninferiority": 96,
+    "paired_test_runs": 27360,
+    "paired_validation_runs": 2808,
+    "pareto": 156,
+    "policy_validation_summary": 26,
+    "revenue_constraints": 16,
+    "shapley_decomposition": 20,
+    "strategy_test": 63,
+    "wait_survival": 121,
+    "waiting_validation": 32
+  },
+  "figures": 12,
+  "checks": [
+    "finite payoffs",
+    "Poisson mark maximum and Bellman fixture",
+    "identical stock baseline on one scene",
+    "matched shift and seed keys",
+    "temporal cohorts",
+    "Shapley sums to total",
+    "Brier bounds",
+    "figure and document links"
+  ]
+}

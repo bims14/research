@@ -1,0 +1,9 @@
+split,reason,n
+test,after_age_support,386
+test,after_recorded_close,1068
+test,no_matrix_distance,9
+test,outside_supported_radius,2
+validation,after_age_support,171
+validation,after_recorded_close,467
+validation,no_matrix_distance,1
+validation,outside_supported_radius,1

@@ -1,0 +1,143 @@
+{
+  "extraction": {
+    "scanned": 15794372,
+    "retained_snapshots": 3163372,
+    "selected_shifts": 7120,
+    "initial_or_discontinuous_new_not_timed": 1046656,
+    "same_second_snapshots": 53311,
+    "known_or_assumed_busy_rows": 42772,
+    "untimed_win_end_imputed_to_shift_end": 0,
+    "malformed": 0,
+    "outside_shift": 0,
+    "contributing_seconds": 14683678,
+    "new_orders": 8807812,
+    "suitable_orders": 1976633
+  },
+  "dispersion": {
+    "drivers": 691,
+    "intervals": 570210,
+    "scale": 0.6083134916452173,
+    "low95": 0.5732949404319584,
+    "high95": 0.6433320428584762,
+    "interpretation": "excess Pearson raw variance as a ratio to model expected count"
+  },
+  "positive_all_arrival_gaps": {
+    "n": 485724,
+    "p10": 2,
+    "p50": 5,
+    "p90": 8
+  },
+  "episodes": [
+    {
+      "split": "test",
+      "reason": "busy",
+      "count": 2034
+    },
+    {
+      "split": "test",
+      "reason": "end_of_observation",
+      "count": 650
+    },
+    {
+      "split": "test",
+      "reason": "market_change",
+      "count": 560
+    },
+    {
+      "split": "test",
+      "reason": "snapshot_gap",
+      "count": 2293
+    },
+    {
+      "split": "test",
+      "reason": "suitable",
+      "count": 231201
+    },
+    {
+      "split": "test",
+      "reason": "unknown_zone",
+      "count": 5
+    },
+    {
+      "split": "test",
+      "reason": "zone_change",
+      "count": 1643
+    },
+    {
+      "split": "train",
+      "reason": "busy",
+      "count": 6690
+    },
+    {
+      "split": "train",
+      "reason": "end_of_observation",
+      "count": 2126
+    },
+    {
+      "split": "train",
+      "reason": "market_change",
+      "count": 1816
+    },
+    {
+      "split": "train",
+      "reason": "snapshot_gap",
+      "count": 7592
+    },
+    {
+      "split": "train",
+      "reason": "suitable",
+      "count": 783055
+    },
+    {
+      "split": "train",
+      "reason": "unknown_zone",
+      "count": 36
+    },
+    {
+      "split": "train",
+      "reason": "zone_change",
+      "count": 5630
+    },
+    {
+      "split": "validation",
+      "reason": "busy",
+      "count": 1520
+    },
+    {
+      "split": "validation",
+      "reason": "end_of_observation",
+      "count": 519
+    },
+    {
+      "split": "validation",
+      "reason": "market_change",
+      "count": 396
+    },
+    {
+      "split": "validation",
+      "reason": "snapshot_gap",
+      "count": 1693
+    },
+    {
+      "split": "validation",
+      "reason": "suitable",
+      "count": 176810
+    },
+    {
+      "split": "validation",
+      "reason": "unknown_zone",
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "reason": "zone_change",
+      "count": 1240
+    }
+  ],
+  "test_km_60": 0.9775335562127864,
+  "test_km_60_left": 0.9784329637196568,
+  "test_median_s": 10,
+  "fit_global_rate_offer_min": 35.89702009149111,
+  "fit_global_rate_good_min": 7.953405280607046,
+  "valuation_warning": "Observation of an order is interval censored; fit refers to first detected exposure in a free proxy episode."
+}

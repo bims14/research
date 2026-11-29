@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="505" viewBox="0 0 880 505" role="img">
+<title>Цена заказа и реализованная доходность</title><desc>Тест 18–21 декабря · завершённые поездки · последняя группа 1 200+ ₽</desc><rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, sans-serif" fill="#163544">
+<text x="32" y="34" font-size="23" font-weight="650">Цена заказа и реализованная доходность</text>
+<text x="32" y="60" font-size="13" fill="#4d6876">Тест 18–21 декабря · завершённые поездки · последняя группа 1 200+ ₽</text>
+<path d="M88 395.00 H830" stroke="#e4eae9"/><text x="79" y="399.00" font-size="11" text-anchor="end">0</text>
+<path d="M88 335.00 H830" stroke="#e4eae9"/><text x="79" y="339.00" font-size="11" text-anchor="end">575.01</text>
+<path d="M88 275.00 H830" stroke="#e4eae9"/><text x="79" y="279.00" font-size="11" text-anchor="end">1 150</text>
+<path d="M88 215.00 H830" stroke="#e4eae9"/><text x="79" y="219.00" font-size="11" text-anchor="end">1 725</text>
+<path d="M88 155.00 H830" stroke="#e4eae9"/><text x="79" y="159.00" font-size="11" text-anchor="end">2 300</text>
+<path d="M88 95.00 H830" stroke="#e4eae9"/><text x="79" y="99.00" font-size="11" text-anchor="end">2 875</text>
+<text x="88.00" y="417" font-size="11" text-anchor="middle">0</text>
+<text x="194.00" y="417" font-size="11" text-anchor="middle">171.43</text>
+<text x="300.00" y="417" font-size="11" text-anchor="middle">342.86</text>
+<text x="406.00" y="417" font-size="11" text-anchor="middle">514.29</text>
+<text x="512.00" y="417" font-size="11" text-anchor="middle">685.71</text>
+<text x="618.00" y="417" font-size="11" text-anchor="middle">857.14</text>
+<text x="724.00" y="417" font-size="11" text-anchor="middle">1 029</text>
+<text x="830.00" y="417" font-size="11" text-anchor="middle">1 200</text>
+<text x="459.0" y="441" font-size="13" text-anchor="middle">нижняя граница цены пассажира, ₽</text>
+<text x="24" y="245.0" transform="rotate(-90 24 245.0)" font-size="13" text-anchor="middle">выручка, ₽/ч</text>
+<polyline points="88.00,245.29 149.83,254.08 211.67,259.79 273.50,262.46 335.33,253.34 397.17,242.23 459.00,228.91 520.83,215.40 582.67,204.75 644.50,232.08 706.33,170.37 830.00,122.27" fill="none" stroke="#168078" stroke-width="2.5"/>
+<circle cx="88.00" cy="245.29" r="3" fill="#168078"><title>0: 1 435</title></circle>
+<circle cx="149.83" cy="254.08" r="3" fill="#168078"><title>100: 1 351</title></circle>
+<circle cx="211.67" cy="259.79" r="3" fill="#168078"><title>200: 1 296</title></circle>
+<circle cx="273.50" cy="262.46" r="3" fill="#168078"><title>300: 1 270</title></circle>
+<circle cx="335.33" cy="253.34" r="3" fill="#168078"><title>400: 1 358</title></circle>
+<circle cx="397.17" cy="242.23" r="3" fill="#168078"><title>500: 1 464</title></circle>
+<circle cx="459.00" cy="228.91" r="3" fill="#168078"><title>600: 1 592</title></circle>
+<circle cx="520.83" cy="215.40" r="3" fill="#168078"><title>700: 1 721</title></circle>
+<circle cx="582.67" cy="204.75" r="3" fill="#168078"><title>800: 1 823</title></circle>
+<circle cx="644.50" cy="232.08" r="3" fill="#168078"><title>900: 1 561</title></circle>
+<circle cx="706.33" cy="170.37" r="3" fill="#168078"><title>1 000: 2 153</title></circle>
+<circle cx="830.00" cy="122.27" r="3" fill="#168078"><title>1 200: 2 614</title></circle>
+<circle cx="88" cy="474" r="4" fill="#168078"/><text x="97" y="478" font-size="12">Подача и поездка</text>
+<polyline points="88.00,289.20 149.83,312.11 211.67,305.59 273.50,304.11 335.33,296.44 397.17,289.51 459.00,277.53 520.83,263.10 582.67,269.43 644.50,252.68 706.33,273.64 830.00,204.29" fill="none" stroke="#8c56ae" stroke-width="2.5"/>
+<circle cx="88.00" cy="289.20" r="3" fill="#8c56ae"><title>0: 1 014</title></circle>
+<circle cx="149.83" cy="312.11" r="3" fill="#8c56ae"><title>100: 794.36</title></circle>
+<circle cx="211.67" cy="305.59" r="3" fill="#8c56ae"><title>200: 856.87</title></circle>
+<circle cx="273.50" cy="304.11" r="3" fill="#8c56ae"><title>300: 871.07</title></circle>
+<circle cx="335.33" cy="296.44" r="3" fill="#8c56ae"><title>400: 944.52</title></circle>
+<circle cx="397.17" cy="289.51" r="3" fill="#8c56ae"><title>500: 1 011</title></circle>
+<circle cx="459.00" cy="277.53" r="3" fill="#8c56ae"><title>600: 1 126</title></circle>
+<circle cx="520.83" cy="263.10" r="3" fill="#8c56ae"><title>700: 1 264</title></circle>
+<circle cx="582.67" cy="269.43" r="3" fill="#8c56ae"><title>800: 1 203</title></circle>
+<circle cx="644.50" cy="252.68" r="3" fill="#8c56ae"><title>900: 1 364</title></circle>
+<circle cx="706.33" cy="273.64" r="3" fill="#8c56ae"><title>1 000: 1 163</title></circle>
+<circle cx="830.00" cy="204.29" r="3" fill="#8c56ae"><title>1 200: 1 828</title></circle>
+<circle cx="240" cy="474" r="4" fill="#8c56ae"/><text x="249" y="478" font-size="12">С наблюдаемым ожиданием</text>
+</g>
+</svg>

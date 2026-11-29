@@ -1,0 +1,16 @@
+{
+  "seeds": [
+    109,
+    577,
+    1091
+  ],
+  "initial_excluded": 8,
+  "selected_shifts": {
+    "validation": 339,
+    "test": 643
+  },
+  "drivers": {
+    "validation": 267,
+    "test": 437
+  }
+}

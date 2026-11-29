@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" role="img" viewBox="0 0 920 540">
+<title>Интервал между наблюдаемыми пачками</title><desc>Тест · только непрерывные сегменты · хвост выше 60 с не показан</desc><rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui,sans-serif" fill="#203645"><text x="34" y="38" font-weight="650" font-size="24">Интервал между наблюдаемыми пачками</text>
+<text x="34" y="65" font-size="13" fill="#536a77">Тест · только непрерывные сегменты · хвост выше 60 с не показан</text>
+<path d="M109 412.00H876" stroke="#e0e8eb"/>
+<text x="99.00" y="416.00" text-anchor="end" font-size="11">0</text>
+<path d="M109 349.60H876" stroke="#e0e8eb"/>
+<text x="99.00" y="353.60" text-anchor="end" font-size="11">51 772</text>
+<path d="M109 287.20H876" stroke="#e0e8eb"/>
+<text x="99.00" y="291.20" text-anchor="end" font-size="11">103 544</text>
+<path d="M109 224.80H876" stroke="#e0e8eb"/>
+<text x="99.00" y="228.80" text-anchor="end" font-size="11">155 317</text>
+<path d="M109 162.40H876" stroke="#e0e8eb"/>
+<text x="99.00" y="166.40" text-anchor="end" font-size="11">207 089</text>
+<path d="M109 100.00H876" stroke="#e0e8eb"/>
+<text x="99.00" y="104.00" text-anchor="end" font-size="11">258 861</text>
+<text x="109.00" y="437.00" text-anchor="middle" font-size="11">1</text>
+<text x="218.57" y="437.00" text-anchor="middle" font-size="11">9.29</text>
+<text x="328.14" y="437.00" text-anchor="middle" font-size="11">17.57</text>
+<text x="437.71" y="437.00" text-anchor="middle" font-size="11">25.86</text>
+<text x="547.29" y="437.00" text-anchor="middle" font-size="11">34.14</text>
+<text x="656.86" y="437.00" text-anchor="middle" font-size="11">42.43</text>
+<text x="766.43" y="437.00" text-anchor="middle" font-size="11">50.71</text>
+<text x="876.00" y="437.00" text-anchor="middle" font-size="11">59</text>
+<text x="492.50" y="465.00" text-anchor="middle" font-size="13">секунды</text>
+<text x="22" y="256.0" text-anchor="middle" transform="rotate(-90 22 256.0)">число интервалов</text>
+<polyline stroke="#08786d" stroke-width="2.4" fill="none" points="109.00,386.01 122.22,378.28 135.45,380.76 148.67,382.25 161.90,123.11 175.12,310.84 188.34,402.25 201.57,405.35 214.79,406.42 228.02,395.62 241.24,397.92 254.47,409.14 267.69,409.82 280.91,410.28 294.14,409.64 307.36,408.80 320.59,410.90 333.81,411.14 347.03,411.25 360.26,411.17 373.48,410.81 386.71,411.41 399.93,411.57 413.16,411.62 426.38,411.66 439.60,411.58 452.83,411.61 466.05,411.76 479.28,411.81 492.50,411.78 505.72,411.82 518.95,411.78 532.17,411.86 545.40,411.89 558.62,411.87 571.84,411.85 585.07,411.85 598.29,411.88 611.52,411.90 624.74,411.89 637.97,411.90 651.19,411.90 664.41,411.90 677.64,411.93 690.86,411.90 704.09,411.99 717.31,411.98 730.53,411.98 743.76,411.99 756.98,411.99 770.21,412.00 783.43,412.00 796.66,411.99 809.88,412.00 823.10,412.00 836.33,412.00 862.78,412.00 876.00,412.00"/>
+<circle cx="109.00" cy="386.01" r="3" fill="#08786d"><title>1, 21 560</title></circle>
+<circle cx="122.22" cy="378.28" r="3" fill="#08786d"><title>2, 27 977</title></circle>
+<circle cx="135.45" cy="380.76" r="3" fill="#08786d"><title>3, 25 920</title></circle>
+<circle cx="148.67" cy="382.25" r="3" fill="#08786d"><title>4, 24 679</title></circle>
+<circle cx="161.90" cy="123.11" r="3" fill="#08786d"><title>5, 239 686</title></circle>
+<circle cx="175.12" cy="310.84" r="3" fill="#08786d"><title>6, 83 933</title></circle>
+<circle cx="188.34" cy="402.25" r="3" fill="#08786d"><title>7, 8 089</title></circle>
+<circle cx="201.57" cy="405.35" r="3" fill="#08786d"><title>8, 5 520</title></circle>
+<circle cx="214.79" cy="406.42" r="3" fill="#08786d"><title>9, 4 630</title></circle>
+<circle cx="228.02" cy="395.62" r="3" fill="#08786d"><title>10, 13 587</title></circle>
+<circle cx="241.24" cy="397.92" r="3" fill="#08786d"><title>11, 11 681</title></circle>
+<circle cx="254.47" cy="409.14" r="3" fill="#08786d"><title>12, 2 370</title></circle>
+<circle cx="267.69" cy="409.82" r="3" fill="#08786d"><title>13, 1 811</title></circle>
+<circle cx="280.91" cy="410.28" r="3" fill="#08786d"><title>14, 1 424</title></circle>
+<circle cx="294.14" cy="409.64" r="3" fill="#08786d"><title>15, 1 962</title></circle>
+<circle cx="307.36" cy="408.80" r="3" fill="#08786d"><title>16, 2 654</title></circle>
+<circle cx="320.59" cy="410.90" r="3" fill="#08786d"><title>17, 910</title></circle>
+<circle cx="333.81" cy="411.14" r="3" fill="#08786d"><title>18, 716</title></circle>
+<circle cx="347.03" cy="411.25" r="3" fill="#08786d"><title>19, 622</title></circle>
+<circle cx="360.26" cy="411.17" r="3" fill="#08786d"><title>20, 687</title></circle>
+<circle cx="373.48" cy="410.81" r="3" fill="#08786d"><title>21, 985</title></circle>
+<circle cx="386.71" cy="411.41" r="3" fill="#08786d"><title>22, 492</title></circle>
+<circle cx="399.93" cy="411.57" r="3" fill="#08786d"><title>23, 356</title></circle>
+<circle cx="413.16" cy="411.62" r="3" fill="#08786d"><title>24, 319</title></circle>
+<circle cx="426.38" cy="411.66" r="3" fill="#08786d"><title>25, 283</title></circle>
+<circle cx="439.60" cy="411.58" r="3" fill="#08786d"><title>26, 345</title></circle>
+<circle cx="452.83" cy="411.61" r="3" fill="#08786d"><title>27, 326</title></circle>
+<circle cx="466.05" cy="411.76" r="3" fill="#08786d"><title>28, 196</title></circle>
+<circle cx="479.28" cy="411.81" r="3" fill="#08786d"><title>29, 154</title></circle>
+<circle cx="492.50" cy="411.78" r="3" fill="#08786d"><title>30, 182</title></circle>
+<circle cx="505.72" cy="411.82" r="3" fill="#08786d"><title>31, 151</title></circle>
+<circle cx="518.95" cy="411.78" r="3" fill="#08786d"><title>32, 186</title></circle>
+<circle cx="532.17" cy="411.86" r="3" fill="#08786d"><title>33, 117</title></circle>
+<circle cx="545.40" cy="411.89" r="3" fill="#08786d"><title>34, 92</title></circle>
+<circle cx="558.62" cy="411.87" r="3" fill="#08786d"><title>35, 104</title></circle>
+<circle cx="571.84" cy="411.85" r="3" fill="#08786d"><title>36, 125</title></circle>
+<circle cx="585.07" cy="411.85" r="3" fill="#08786d"><title>37, 124</title></circle>
+<circle cx="598.29" cy="411.88" r="3" fill="#08786d"><title>38, 99</title></circle>
+<circle cx="611.52" cy="411.90" r="3" fill="#08786d"><title>39, 83</title></circle>
+<circle cx="624.74" cy="411.89" r="3" fill="#08786d"><title>40, 90</title></circle>
+<circle cx="637.97" cy="411.90" r="3" fill="#08786d"><title>41, 79</title></circle>
+<circle cx="651.19" cy="411.90" r="3" fill="#08786d"><title>42, 84</title></circle>
+<circle cx="664.41" cy="411.90" r="3" fill="#08786d"><title>43, 86</title></circle>
+<circle cx="677.64" cy="411.93" r="3" fill="#08786d"><title>44, 60</title></circle>
+<circle cx="690.86" cy="411.90" r="3" fill="#08786d"><title>45, 84</title></circle>
+<circle cx="704.09" cy="411.99" r="3" fill="#08786d"><title>46, 10</title></circle>
+<circle cx="717.31" cy="411.98" r="3" fill="#08786d"><title>47, 16</title></circle>
+<circle cx="730.53" cy="411.98" r="3" fill="#08786d"><title>48, 20</title></circle>
+<circle cx="743.76" cy="411.99" r="3" fill="#08786d"><title>49, 12</title></circle>
+<circle cx="756.98" cy="411.99" r="3" fill="#08786d"><title>50, 6</title></circle>
+<circle cx="770.21" cy="412.00" r="3" fill="#08786d"><title>51, 4</title></circle>
+<circle cx="783.43" cy="412.00" r="3" fill="#08786d"><title>52, 4</title></circle>
+<circle cx="796.66" cy="411.99" r="3" fill="#08786d"><title>53, 6</title></circle>
+<circle cx="809.88" cy="412.00" r="3" fill="#08786d"><title>54, 2</title></circle>
+<circle cx="823.10" cy="412.00" r="3" fill="#08786d"><title>55, 2</title></circle>
+<circle cx="836.33" cy="412.00" r="3" fill="#08786d"><title>56, 2</title></circle>
+<circle cx="862.78" cy="412.00" r="3" fill="#08786d"><title>58, 3</title></circle>
+<circle cx="876.00" cy="412.00" r="3" fill="#08786d"><title>59, 1</title></circle>
+</g>
+</svg>

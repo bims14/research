@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="505" viewBox="0 0 880 505" role="img">
+<title>Исходы по волнам смарт-уведомлений</title><desc>Все даты · поздние волны встречаются реже · без причинной интерпретации</desc><rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, sans-serif" fill="#163544">
+<text x="32" y="34" font-size="23" font-weight="650">Исходы по волнам смарт-уведомлений</text>
+<text x="32" y="60" font-size="13" fill="#4d6876">Все даты · поздние волны встречаются реже · без причинной интерпретации</text>
+<path d="M88 395.00 H830" stroke="#e4eae9"/><text x="79" y="399.00" font-size="11" text-anchor="end">0</text>
+<path d="M88 335.00 H830" stroke="#e4eae9"/><text x="79" y="339.00" font-size="11" text-anchor="end">5.1</text>
+<path d="M88 275.00 H830" stroke="#e4eae9"/><text x="79" y="279.00" font-size="11" text-anchor="end">10.2</text>
+<path d="M88 215.00 H830" stroke="#e4eae9"/><text x="79" y="219.00" font-size="11" text-anchor="end">15.3</text>
+<path d="M88 155.00 H830" stroke="#e4eae9"/><text x="79" y="159.00" font-size="11" text-anchor="end">20.4</text>
+<path d="M88 95.00 H830" stroke="#e4eae9"/><text x="79" y="99.00" font-size="11" text-anchor="end">25.51</text>
+<text x="88.00" y="417" font-size="11" text-anchor="middle">1</text>
+<text x="194.00" y="417" font-size="11" text-anchor="middle">1.43</text>
+<text x="300.00" y="417" font-size="11" text-anchor="middle">1.86</text>
+<text x="406.00" y="417" font-size="11" text-anchor="middle">2.29</text>
+<text x="512.00" y="417" font-size="11" text-anchor="middle">2.71</text>
+<text x="618.00" y="417" font-size="11" text-anchor="middle">3.14</text>
+<text x="724.00" y="417" font-size="11" text-anchor="middle">3.57</text>
+<text x="830.00" y="417" font-size="11" text-anchor="middle">4</text>
+<text x="459.0" y="441" font-size="13" text-anchor="middle">волна</text>
+<text x="24" y="245.0" transform="rotate(-90 24 245.0)" font-size="13" text-anchor="middle">доля уведомлений, %</text>
+<polyline points="88.00,122.27 335.33,280.59 582.67,327.99 830.00,334.87" fill="none" stroke="#168078" stroke-width="2.5"/>
+<circle cx="88.00" cy="122.27" r="3" fill="#168078"><title>1: 23.19</title></circle>
+<circle cx="335.33" cy="280.59" r="3" fill="#168078"><title>2: 9.73</title></circle>
+<circle cx="582.67" cy="327.99" r="3" fill="#168078"><title>3: 5.7</title></circle>
+<circle cx="830.00" cy="334.87" r="3" fill="#168078"><title>4: 5.11</title></circle>
+<circle cx="88" cy="474" r="4" fill="#168078"/><text x="97" y="478" font-size="12">accept</text>
+<polyline points="88.00,380.72 335.33,337.94 582.67,371.26 830.00,381.90" fill="none" stroke="#8c56ae" stroke-width="2.5"/>
+<circle cx="88.00" cy="380.72" r="3" fill="#8c56ae"><title>1: 1.21</title></circle>
+<circle cx="335.33" cy="337.94" r="3" fill="#8c56ae"><title>2: 4.85</title></circle>
+<circle cx="582.67" cy="371.26" r="3" fill="#8c56ae"><title>3: 2.02</title></circle>
+<circle cx="830.00" cy="381.90" r="3" fill="#8c56ae"><title>4: 1.11</title></circle>
+<circle cx="160" cy="474" r="4" fill="#8c56ae"/><text x="169" y="478" font-size="12">acceptFailed</text>
+<polyline points="88.00,289.35 335.33,362.89 582.67,374.59 830.00,377.01" fill="none" stroke="#ca6b3c" stroke-width="2.5"/>
+<circle cx="88.00" cy="289.35" r="3" fill="#ca6b3c"><title>1: 8.98</title></circle>
+<circle cx="335.33" cy="362.89" r="3" fill="#ca6b3c"><title>2: 2.73</title></circle>
+<circle cx="582.67" cy="374.59" r="3" fill="#ca6b3c"><title>3: 1.74</title></circle>
+<circle cx="830.00" cy="377.01" r="3" fill="#ca6b3c"><title>4: 1.53</title></circle>
+<circle cx="280" cy="474" r="4" fill="#ca6b3c"/><text x="289" y="478" font-size="12">Связанное завершение</text>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "shift_metrics": {
+    "rows": 35705,
+    "absolute_path": "shift_metrics.parquet",
+    "columns": 50,
+    "values_checked": 1785250,
+    "sha256": "37caf2126995335e7000c7aa8b902ad6218c6f3456a4046773c4c7a50a484f0c"
+  },
+  "driver_metrics": {
+    "rows": 1410,
+    "absolute_path": "driver_metrics.parquet",
+    "columns": 42,
+    "values_checked": 59220,
+    "sha256": "3fdf2c1f312dade5d1d293c7d2f998aaa6d8645b4846a7c2ffec8c40399e923f"
+  },
+  "zone_metrics": {
+    "rows": 18886,
+    "absolute_path": "zone_metrics.parquet",
+    "columns": 25,
+    "values_checked": 472150,
+    "sha256": "ae2f74cfc1067b43fbc94ced7cc4bb7df5985b112a03c3329031708fae1306b2"
+  }
+}

@@ -1,0 +1,5 @@
+group,n,seconds,over_60,over_120
+all,229701,10859142,14238,10754
+no_observed_trip_between_frames,219101,6178918,6422,4216
+started_trip_before_next_frame,4700,3246813,4200,3954
+busy_at_start,5900,1433411,3616,2584

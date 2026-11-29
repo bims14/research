@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="460" viewBox="0 0 860 460">
+<title>Завершённые поездки</title><rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui,sans-serif" fill="#193643">
+<text x="44" y="39" font-size="23">Завершённые поездки</text>
+<text x="44" y="63" font-size="13">Тест 18–21 декабря · эмпирическая функция распределения</text>
+<path d="M82 370H810" stroke="#dce7e9"/>
+<text x="38" y="374" font-size="12">0.0</text>
+<text x="82.0" y="393" font-size="12" text-anchor="middle">0,0</text>
+<path d="M82 318H810" stroke="#dce7e9"/>
+<text x="38" y="322" font-size="12">0.2</text>
+<text x="227.6" y="393" font-size="12" text-anchor="middle">2,4</text>
+<path d="M82 266H810" stroke="#dce7e9"/>
+<text x="38" y="270" font-size="12">0.4</text>
+<text x="373.2" y="393" font-size="12" text-anchor="middle">4,8</text>
+<path d="M82 214H810" stroke="#dce7e9"/>
+<text x="38" y="218" font-size="12">0.6</text>
+<text x="518.8" y="393" font-size="12" text-anchor="middle">7,2</text>
+<path d="M82 162H810" stroke="#dce7e9"/>
+<text x="38" y="166" font-size="12">0.8</text>
+<text x="664.4" y="393" font-size="12" text-anchor="middle">9,6</text>
+<path d="M82 110H810" stroke="#dce7e9"/>
+<text x="38" y="114" font-size="12">1.0</text>
+<text x="810.0" y="393" font-size="12" text-anchor="middle">12,0</text>
+<polyline fill="none" stroke="#1b7f73" stroke-width="2.2" points="82.00,279.42 142.67,279.42 142.67,226.86 203.33,226.86 203.33,194.51 264.00,194.51 264.00,170.25 324.67,170.25 324.67,152.46 385.33,152.46 385.33,143.56 446.00,143.56 446.00,132.64 506.67,132.64 506.67,127.39 567.33,127.39 567.33,122.94 628.00,122.94 628.00,117.28 688.67,117.28 688.67,115.26 749.33,115.26 749.33,113.23 810.00,113.23 810.00,112.02 810.00,112.02"/>
+<text x="300" y="432" fill="#1b7f73">История</text>
+<polyline fill="none" stroke="#9960a8" stroke-width="2.2" points="82.00,290.88 142.67,290.88 142.67,223.89 203.33,223.89 203.33,181.44 264.00,181.44 264.00,155.96 324.67,155.96 324.67,138.04 385.33,138.04 385.33,122.94 446.00,122.94 446.00,116.33 506.67,116.33 506.67,113.23 567.33,113.23 567.33,110.81 628.00,110.81 628.00,110.40 688.67,110.40 688.67,110.00 810.00,110.00"/>
+<text x="468" y="432" fill="#9960a8">Симуляция</text>
+</g></svg>

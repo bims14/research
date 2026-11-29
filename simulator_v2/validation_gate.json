@@ -1,0 +1,24 @@
+{
+  "status": "failed",
+  "criteria": "<=10% per main metric; <=2pp zero-shift share in validation and test",
+  "missed": {
+    "validation": [
+      "bids",
+      "feed_size",
+      "gap",
+      "gross",
+      "gross_hour",
+      "rides",
+      "zero"
+    ],
+    "test": [
+      "bids",
+      "feed_size",
+      "gap",
+      "gross",
+      "gross_hour",
+      "rides",
+      "zero"
+    ]
+  }
+}

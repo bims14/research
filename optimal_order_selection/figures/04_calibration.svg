@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" role="img" viewBox="0 0 920 540">
+<title>Калибровка двух стадий ставки</title><desc>Тест · только наблюдавшиеся ставки, завершение условно на выигрыше</desc><rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui,sans-serif" fill="#203645"><text x="34" y="38" font-weight="650" font-size="24">Калибровка двух стадий ставки</text>
+<text x="34" y="65" font-size="13" fill="#536a77">Тест · только наблюдавшиеся ставки, завершение условно на выигрыше</text>
+<path d="M109 412.00H876" stroke="#e0e8eb"/>
+<text x="99.00" y="416.00" text-anchor="end" font-size="11">0</text>
+<path d="M109 349.60H876" stroke="#e0e8eb"/>
+<text x="99.00" y="353.60" text-anchor="end" font-size="11">0.22</text>
+<path d="M109 287.20H876" stroke="#e0e8eb"/>
+<text x="99.00" y="291.20" text-anchor="end" font-size="11">0.43</text>
+<path d="M109 224.80H876" stroke="#e0e8eb"/>
+<text x="99.00" y="228.80" text-anchor="end" font-size="11">0.65</text>
+<path d="M109 162.40H876" stroke="#e0e8eb"/>
+<text x="99.00" y="166.40" text-anchor="end" font-size="11">0.86</text>
+<path d="M109 100.00H876" stroke="#e0e8eb"/>
+<text x="99.00" y="104.00" text-anchor="end" font-size="11">1.08</text>
+<text x="109.00" y="437.00" text-anchor="middle" font-size="11">0</text>
+<text x="218.57" y="437.00" text-anchor="middle" font-size="11">0.14</text>
+<text x="328.14" y="437.00" text-anchor="middle" font-size="11">0.29</text>
+<text x="437.71" y="437.00" text-anchor="middle" font-size="11">0.43</text>
+<text x="547.29" y="437.00" text-anchor="middle" font-size="11">0.57</text>
+<text x="656.86" y="437.00" text-anchor="middle" font-size="11">0.71</text>
+<text x="766.43" y="437.00" text-anchor="middle" font-size="11">0.86</text>
+<text x="876.00" y="437.00" text-anchor="middle" font-size="11">1</text>
+<text x="492.50" y="465.00" text-anchor="middle" font-size="13">предсказанная вероятность</text>
+<text x="22" y="256.0" text-anchor="middle" transform="rotate(-90 22 256.0)">наблюдаемая доля</text>
+<polyline stroke="#08786d" stroke-width="2.4" fill="none" points="109.00,412.00 876.00,123.11"/>
+<circle cx="109.00" cy="412.00" r="3" fill="#08786d"><title>0, 0</title></circle>
+<circle cx="876.00" cy="123.11" r="3" fill="#08786d"><title>1, 1</title></circle>
+<circle cx="109" cy="503" r="4" fill="#08786d"/>
+<text x="118.00" y="507.00" text-anchor="start" font-size="12">Идеальная калибровка</text>
+<polyline stroke="#526fba" stroke-width="2.4" fill="none" points="149.89,392.93 237.71,356.02 292.80,336.97 379.00,303.79 449.34,274.57 541.82,241.72 605.14,213.16 645.90,183.20"/>
+<circle cx="149.89" cy="392.93" r="3" fill="#526fba"><title>0.05, 0.07</title></circle>
+<circle cx="237.71" cy="356.02" r="3" fill="#526fba"><title>0.17, 0.19</title></circle>
+<circle cx="292.80" cy="336.97" r="3" fill="#526fba"><title>0.24, 0.26</title></circle>
+<circle cx="379.00" cy="303.79" r="3" fill="#526fba"><title>0.35, 0.37</title></circle>
+<circle cx="449.34" cy="274.57" r="3" fill="#526fba"><title>0.44, 0.48</title></circle>
+<circle cx="541.82" cy="241.72" r="3" fill="#526fba"><title>0.56, 0.59</title></circle>
+<circle cx="605.14" cy="213.16" r="3" fill="#526fba"><title>0.65, 0.69</title></circle>
+<circle cx="645.90" cy="183.20" r="3" fill="#526fba"><title>0.7, 0.79</title></circle>
+<circle cx="293" cy="503" r="4" fill="#526fba"/>
+<text x="302.00" y="507.00" text-anchor="start" font-size="12">win</text>
+<polyline stroke="#b96437" stroke-width="2.4" fill="none" points="794.24,160.04 840.93,137.99"/>
+<circle cx="794.24" cy="160.04" r="3" fill="#b96437"><title>0.89, 0.87</title></circle>
+<circle cx="840.93" cy="137.99" r="3" fill="#b96437"><title>0.95, 0.95</title></circle>
+<circle cx="388" cy="503" r="4" fill="#b96437"/>
+<text x="397.00" y="507.00" text-anchor="start" font-size="12">complete</text>
+</g>
+</svg>
