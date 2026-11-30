@@ -1,0 +1,9 @@
+task,model,period,n,mae_rub,rmse_rub
+recommended_price,linear,validation,14199,34.0958,49.4626
+recommended_price,linear,diagnostic_test,60430,36.2546,52.9313
+recommended_price,gam,validation,14199,33.4014,48.4283
+recommended_price,gam,diagnostic_test,60430,35.2893,51.9227
+recommended_price,boosting,validation,14199,33.6743,52.2119
+recommended_price,boosting,diagnostic_test,60430,37.0588,61.0604
+recommended_price,gam_without_market,validation,14199,33.7389,49.1682
+recommended_price,gam_without_market,diagnostic_test,60430,36.2124,53.061

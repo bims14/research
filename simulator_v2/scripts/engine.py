@@ -126,10 +126,12 @@ class HistoricalBehaviorPolicy(MatchingPolicy):
         weights=[sum(a*b for a,b in zip(beta,features(x,t))) for x in offers]
         top=max(weights)
         return weighted(offers,[math.exp(x-top) for x in weights],u)
-    def bid_delay(self,z,t,m,size,u):
+    def bid_delay(self,z,t,m,size,u,*,round_seconds=True):
         if not size:return math.inf
         rate=self.fit.prob('action',action_keys(z,t,m,size))
-        return math.ceil(-math.log(max(1e-12,1-u))/rate) if rate>0 else math.inf
+        if rate<=0:return math.inf
+        delay=-math.log(max(1e-12,1-u))/rate
+        return math.ceil(delay) if round_seconds else delay
 
 class AuctionEngine:
     def __init__(self,index,fit,market,seed):
@@ -186,8 +188,11 @@ class MetricsEngine:
         return r
 
 class Simulation:
-    def __init__(self,index,fit,shift,initial,seed,policy=None,trace=False):
+    def __init__(self,index,fit,shift,initial,seed,policy=None,trace=False,*,include_refresh_boundary=False,
+                 continuous_feed_clock=False):
         self.index=index;self.fit=fit;self.sh=shift;self.seed=seed;self.serial=0
+        self.include_refresh_boundary=include_refresh_boundary
+        self.continuous_feed_clock=continuous_feed_clock
         t,z,r=initial
         self.driver=DriverStateEngine(z,r)
         self.market=MarketEngine(index,fit,seed)
@@ -211,7 +216,11 @@ class Simulation:
         if t<=self.sh['shift_end'] and math.isfinite(t):
             self.serial+=1
             # The destination is current at the instant a trip completes.
-            priority=0 if kind=='done' else 1
+            priority=0 if kind=='done' else 2
+            if self.include_refresh_boundary and kind=='feed_action' and t==self.frame_end:
+                # The old frame accounts for the full final second of exposure.
+                # current(t) still excludes orders that close at that timestamp.
+                priority=1
             heappush(self.q,(t,(priority,self.serial),kind,payload))
     def plan_notice(self,t,z):
         self.notice_revision+=1
@@ -253,9 +262,10 @@ class Simulation:
                 self.schedule_refresh(wake)
             return
         m=demand(self.index.market,z,t)
-        dt=self.behavior.bid_delay(z,t,m,len(xs),unit(self.seed,t,9,self.driver.generation))
-        at=t+max(1,dt)
-        if at<self.frame_end:
+        dt=self.behavior.bid_delay(z,t,m,len(xs),unit(self.seed,t,9,self.driver.generation),
+                                   round_seconds=not self.continuous_feed_clock)
+        at=t+max(1e-6 if self.continuous_feed_clock else 1,dt)
+        if at<self.frame_end or (self.include_refresh_boundary and at==self.frame_end):
             self.push(at,'feed_action',self.driver.generation)
 
     def current(self,t):

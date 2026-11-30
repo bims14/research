@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="444" viewBox="0 0 880 444">
+<rect width="880" height="444" fill="white"/>
+<g font-family="sans-serif" fill="#222">
+<text x="42" y="37" font-size="22">Прогноз выигрыша в исторических контекстах</text>
+<text x="105" y="73" font-size="13">Вероятность, %</text>
+<text x="455" y="402" text-anchor="middle" font-size="13">Номинальная надбавка до округления</text>
+<path d="M105 345.0 H815" stroke="#dadfe4"/>
+<text x="94" y="350.0" text-anchor="end" font-size="12">0</text>
+<path d="M105 281.0 H815" stroke="#dadfe4"/>
+<text x="94" y="286.0" text-anchor="end" font-size="12">25</text>
+<path d="M105 217.0 H815" stroke="#dadfe4"/>
+<text x="94" y="222.0" text-anchor="end" font-size="12">50</text>
+<path d="M105 153.0 H815" stroke="#dadfe4"/>
+<text x="94" y="158.0" text-anchor="end" font-size="12">75</text>
+<path d="M105 89.0 H815" stroke="#dadfe4"/>
+<text x="94" y="94.0" text-anchor="end" font-size="12">100</text>
+<polyline fill="none" stroke="#21504c" stroke-width="3" points="105.0,183.1 164.2,201.3 223.3,210.4 282.5,224.2 341.7,231.7 400.8,243.2 460.0,253.3 578.3,268.1 696.7,285.1 815.0,297.1"/>
+<circle cx="105.0" cy="183.1276602787708" r="4" fill="#21504c"/>
+<circle cx="164.16666666666666" cy="201.30861668849283" r="4" fill="#21504c"/>
+<circle cx="223.33333333333331" cy="210.35022255582496" r="4" fill="#21504c"/>
+<circle cx="282.5" cy="224.18433855339873" r="4" fill="#21504c"/>
+<circle cx="341.66666666666663" cy="231.68905085118402" r="4" fill="#21504c"/>
+<circle cx="400.8333333333333" cy="243.20710021256164" r="4" fill="#21504c"/>
+<circle cx="460.0" cy="253.2727795557327" r="4" fill="#21504c"/>
+<circle cx="578.3333333333333" cy="268.0905018705513" r="4" fill="#21504c"/>
+<circle cx="696.6666666666666" cy="285.1096086529894" r="4" fill="#21504c"/>
+<circle cx="815.0" cy="297.10642835677606" r="4" fill="#21504c"/>
+<text x="105" y="429" fill="#21504c" font-size="12">Все</text>
+<polyline fill="none" stroke="#b54420" stroke-width="3" points="105.0,196.6 164.2,215.0 223.3,224.2 282.5,237.5 341.7,244.9 400.8,255.9 460.0,265.0 578.3,278.5 696.7,293.3 815.0,303.6"/>
+<circle cx="105.0" cy="196.56491048910314" r="4" fill="#b54420"/>
+<circle cx="164.16666666666666" cy="214.97540607543996" r="4" fill="#b54420"/>
+<circle cx="223.33333333333331" cy="224.18216335537517" r="4" fill="#b54420"/>
+<circle cx="282.5" cy="237.53492939110484" r="4" fill="#b54420"/>
+<circle cx="341.66666666666663" cy="244.85248456717022" r="4" fill="#b54420"/>
+<circle cx="400.8333333333333" cy="255.8597735050031" r="4" fill="#b54420"/>
+<circle cx="460.0" cy="265.00319037574036" r="4" fill="#b54420"/>
+<circle cx="578.3333333333333" cy="278.54587417756727" r="4" fill="#b54420"/>
+<circle cx="696.6666666666666" cy="293.3320588560038" r="4" fill="#b54420"/>
+<circle cx="815.0" cy="303.57618452758214" r="4" fill="#b54420"/>
+<text x="335" y="429" fill="#b54420" font-size="12">Лента</text>
+<polyline fill="none" stroke="#3c4f89" stroke-width="3" points="105.0,158.5 164.2,176.3 223.3,185.0 282.5,199.8 341.7,207.6 400.8,220.1 460.0,231.8 578.3,249.0 696.7,270.1 815.0,285.3"/>
+<circle cx="105.0" cy="158.53971956240576" r="4" fill="#3c4f89"/>
+<circle cx="164.16666666666666" cy="176.3006573240901" r="4" fill="#3c4f89"/>
+<circle cx="223.33333333333331" cy="185.04006347952088" r="4" fill="#3c4f89"/>
+<circle cx="282.5" cy="199.7549701255078" r="4" fill="#3c4f89"/>
+<circle cx="341.66666666666663" cy="207.60214893552305" r="4" fill="#3c4f89"/>
+<circle cx="400.8333333333333" cy="220.05480521556382" r="4" fill="#3c4f89"/>
+<circle cx="460.0" cy="231.80807202210548" r="4" fill="#3c4f89"/>
+<circle cx="578.3333333333333" cy="248.95890348334854" r="4" fill="#3c4f89"/>
+<circle cx="696.6666666666666" cy="270.06388761852315" r="4" fill="#3c4f89"/>
+<circle cx="815.0" cy="285.2678468994779" r="4" fill="#3c4f89"/>
+<text x="565" y="429" fill="#3c4f89" font-size="12">Уведомления</text>
+<text x="105.0" y="369" text-anchor="middle" font-size="12">0%</text>
+<text x="164.16666666666666" y="369" text-anchor="middle" font-size="12">2.5%</text>
+<text x="223.33333333333331" y="369" text-anchor="middle" font-size="12">5%</text>
+<text x="282.5" y="369" text-anchor="middle" font-size="12">7.5%</text>
+<text x="341.66666666666663" y="369" text-anchor="middle" font-size="12">10%</text>
+<text x="400.8333333333333" y="369" text-anchor="middle" font-size="12">12.5%</text>
+<text x="460.0" y="369" text-anchor="middle" font-size="12">15%</text>
+<text x="578.3333333333333" y="369" text-anchor="middle" font-size="12">20%</text>
+<text x="696.6666666666666" y="369" text-anchor="middle" font-size="12">25%</text>
+<text x="815.0" y="369" text-anchor="middle" font-size="12">30%</text>
+</g></svg>

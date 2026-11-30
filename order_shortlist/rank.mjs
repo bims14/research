@@ -20,7 +20,7 @@ for await (const line of createInterface({ input: process.stdin, crlfDelay: Infi
   const picked = (list) => list.findIndex((card) => card.order.id === row.target) + 1
   const closest = nearest[0]
   const recommended = hybrid[0]
-  const score = ({ order, pickup }) => offerRevenue(order.price, pickup, order.duration, policy).perMinute
+  const score = ({ order, pickup }) => offerRevenue(order.price, pickup, order.duration, policy).perHour / 60
   const mostExpensive = price[0]
   const bestRate = revenue[0]
   const originalRank = cards.findIndex((card) => card.order.id === row.target) + 1
@@ -35,7 +35,7 @@ for await (const line of createInterface({ input: process.stdin, crlfDelay: Infi
     scan_until_target_with_shortlist: hybridRank || hybrid.length + fallbackRank,
     nearest_first_rate: score(closest), nearest_first_pickup_m: closest.pickup,
     price_first_rate: score(mostExpensive), price_first_pickup_m: mostExpensive.pickup,
-    revenue_first_rate: bestRate.perMinute, revenue_first_pickup_m: bestRate.pickup,
-    hybrid_first_rate: recommended.perMinute, hybrid_first_pickup_m: recommended.pickup,
+    revenue_first_rate: bestRate.perHour / 60, revenue_first_pickup_m: bestRate.pickup,
+    hybrid_first_rate: recommended.perHour / 60, hybrid_first_pickup_m: recommended.pickup,
   }) + '\n')
 }

@@ -1,0 +1,19 @@
+{
+  "test_logged_contexts": 7683,
+  "base_supported_contexts": 7654,
+  "win_response_median_seconds": {
+    "0": 6.0,
+    "1": 5.0
+  },
+  "factual_shifts_with_logged_bids": 5355,
+  "factual_revenue_on_included_bids": 7314610.0,
+  "causal_diagnostic": {
+    "total": 26234,
+    "supported": 20317,
+    "contrast": -0.25172606323409963,
+    "effective_sample": {
+      "0": 15720.942667924375,
+      "1": 3866.189585749173
+    }
+  }
+}

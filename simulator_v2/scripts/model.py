@@ -5,7 +5,7 @@ from math import exp
 import math
 
 def key(*xs): return '|'.join(map(str,xs))
-def band(t): return (t//14400)%6
+def band(t): return int(t//14400)%6
 def dist_bin(m): return bisect_right((400,1000,2000,4000,8000,15000),m)
 def age_bin(a): return bisect_right((15,35,65,120,240,480,900,1800),max(0,a))
 def pickup_bin(m):return bisect_right((500,1500,3500),m)
@@ -150,6 +150,23 @@ def auction_keys(o,source,t,pick,bid,m):
 def features(c,t):
     o,d=c
     return (d/1000,math.log(max(1,o[4])/250),math.log(max(1,o[5])/600),math.log1p(max(0,t-o[1])/30))
+
+def train_choice(cases):
+    """Fit the same regularized multinomial logit for both snapshot resolutions."""
+    beta = [0.] * 4
+    for _ in range(42):
+        gradient = [0.] * 4
+        for alternatives, chosen in cases:
+            scores = [sum(x * y for x, y in zip(values, beta)) for values in alternatives]
+            top = max(scores)
+            weights = [math.exp(score - top) for score in scores]
+            total = sum(weights)
+            for k in range(4):
+                expected = sum(values[k] * weight for values, weight in zip(alternatives, weights)) / total
+                gradient[k] += alternatives[chosen][k] - expected
+        for k in range(4):
+            beta[k] += .14 * (gradient[k] / max(1, len(cases)) - .003 * beta[k])
+    return beta
 
 # Order tuple: id, created, origin, destination, ask, ride_s, ride_m, recommended, known_cancel, known_win.
 class MarketIndex:

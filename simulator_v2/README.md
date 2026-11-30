@@ -2,6 +2,10 @@
 
 [Аудит исходного движка](simulator_audit.md) · [Архитектура](architecture.md) · [Калибровка](calibration_report.md) · [Валидация](validation_report.md) · [Ограничения](limitations.md)
 
+[Отчёт о поведении водителя с формулами и графиками](behavior_report.md)
+
+[Исследование поправок для сокращения отклонения от истории](refinement_report.md)
+
 Воспроизводимое исследование из корня рабочей папки с семью CSV, без изменения исходных данных. Нужны Python 3.12 со стандартным SQLite, C++20 и место для нескольких гигабайт временных данных.
 
 ```bash
@@ -28,7 +32,7 @@ python3 research/simulator_v2/scripts/diagnose_bid_rate.py
 ```
 
 
-[Сравнение исходного Drivee Lab и v2 на общей выборке](legacy_comparison.md) выполняется после полного прогона v2. Для повторения нужен Node.js 24. Если он расположен вне PATH, задайте `NODE_BIN`.
+[Сравнение исходного Drivee Lab и v2 на общей выборке](legacy_comparison.md) выполняется после полного прогона v2. Старый движок берётся из коммита `b8490f0` до применения новой подборки. Для повторения нужен Node.js 24. Если он расположен вне PATH, задайте `NODE_BIN`.
 
 ```bash
 python3 research/simulator_v2/scripts/compare_legacy.py

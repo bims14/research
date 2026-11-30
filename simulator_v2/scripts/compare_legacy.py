@@ -11,7 +11,8 @@ import tempfile
 
 from common import BASE, DAY, OUT, ROOT, WORK, db, dump, rows, write
 
-ENGINE = ROOT/'boilerplate-fullstack/frontend/src/experiment/engine.ts'
+LEGACY_COMMIT = 'b8490f0'
+LEGACY_FILE = 'frontend/src/experiment/engine.ts'
 HARNESS = Path(__file__).with_suffix('.mjs')
 
 
@@ -75,14 +76,14 @@ def prepare_day(reference, c, path):
 
 
 def run_day(task):
-    day,reference,work,node=task
+    day,reference,work,node,engine=task
     c=db()
     inp,out=(work/f'{day}.{ext}' for ext in ('ndjson','json'))
     try:
         prepare_day(reference,c,inp)
     finally:
         c.close()
-    subprocess.run([node,str(HARNESS),str(ENGINE),str(inp),str(out),str(work)],check=True)
+    subprocess.run([node,str(HARNESS),str(engine),str(inp),str(out),str(work)],check=True)
     answer=json.loads(out.read_text())
     assert answer['total']==len(reference)
     print('Compared day',day,flush=True)
@@ -97,8 +98,12 @@ def main():
         info=grouped[int(r['day'])].setdefault(r['shift'],dict(r,seeds=[]))
         info['seeds'].append(int(r['seed']))
     with tempfile.TemporaryDirectory(prefix='legacy-comparison-',dir=WORK) as tmp:
+        engine=Path(tmp)/'legacy-engine.ts'
+        engine.write_bytes(subprocess.check_output(
+            ['git','-C',str(ROOT/'boilerplate-fullstack'),'show',f'{LEGACY_COMMIT}:{LEGACY_FILE}']
+        ))
         with ThreadPoolExecutor(max_workers=int(os.getenv('V2_WORKERS','4'))) as workers:
-            outcomes=list(workers.map(run_day,((d,list(rs.values()),Path(tmp),node_executable())
+            outcomes=list(workers.map(run_day,((d,list(rs.values()),Path(tmp),node_executable(),engine)
                                               for d,rs in sorted(grouped.items()))))
     legacy=[row for x in outcomes for row in x['rows']]
     identifiers={(int(r['shift']),int(r['seed'])) for r in replay if r['side']=='historical'}
@@ -107,7 +112,7 @@ def main():
         assert len(result)==len(identifiers) and set(result)==identifiers
     write(OUT/'legacy_replay.csv',legacy)
     dump(OUT/'legacy_verification.json',dict(
-        paired_shifts=len({s for s,_ in identifiers}),paired_scenarios=len(identifiers),
+        source_commit=LEGACY_COMMIT,paired_shifts=len({s for s,_ in identifiers}),paired_scenarios=len(identifiers),
         per_seed_checks_against_original=sum(x['checked'] for x in outcomes)))
 
 

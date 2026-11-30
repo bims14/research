@@ -1,9 +1,11 @@
 import unittest
+import math
 from types import SimpleNamespace
 from unittest.mock import patch
 
 from engine import ExposureEngine,Fitted,MarketEngine,MetricsEngine,Simulation
 from model import FeedReach,FeedSize
+from refinement import RecencyPolicy
 
 def fixture(close=100,complete=1,ride=10,win=1,rate=100):
     order=(123,0,'5','7',260,ride,2000,280,None,None)
@@ -43,6 +45,36 @@ class LifecycleTest(unittest.TestCase):
         self.assertEqual(sim.run()['bids'],0)
         self.assertIn((6,'cancel',123),sim.events)
         self.assertFalse(sim.market.alive(o,6))
+
+    def test_feed_attempt_due_at_refresh_runs_if_the_order_is_still_open(self):
+        for close, expected in ((100, 1), (15, 0)):
+            with self.subTest(close=close):
+                _, index, fit, shift = fixture(close=close, rate=0)
+                shift['shift_end'] = 16
+                sim = Simulation(index, fit, shift, (0, '5', 1000), 12, trace=True,
+                                 include_refresh_boundary=True)
+                with patch.object(sim.behavior, 'bid_delay', return_value=15):
+                    result = sim.run()
+                self.assertEqual(result['feed_bids'], expected)
+                self.assertEqual([t for t, k, *_ in sim.events if k == 'bid'],
+                                 [15] if expected else [])
+
+    def test_continuous_clock_sends_a_bid_before_a_subsecond_closure(self):
+        _, index, fit, shift = fixture(close=1, rate=0)
+        sim = Simulation(index, fit, shift, (0, '5', 1000), 12, trace=True,
+                         continuous_feed_clock=True)
+        with patch.object(sim.behavior, 'bid_delay', side_effect=lambda *a, round_seconds: (
+                1 if round_seconds else 0.5)):
+            result = sim.run()
+        self.assertEqual(result['feed_bids'], 1)
+        self.assertIn((0.5, 'bid', 123, 'feed'), sim.events)
+
+    def test_recency_clock_uses_new_rate_after_a_time_bucket_boundary(self):
+        fitted = SimpleNamespace(prob=lambda group, keys: 0.0 if keys[0] == 'recency|0' else 0.5)
+        policy = RecencyPolicy(fitted, 'after_trip')
+        policy.anchor = 0
+        delay = policy.bid_delay('5', 0, 0, 3, -math.expm1(-1), round_seconds=False)
+        self.assertAlmostEqual(delay, 7)
     def test_won_bid_not_closed_twice(self):
         o,index,f,sh=fixture(close=2)
         result=Simulation(index,f,sh,(0,'5',1000),12).run()

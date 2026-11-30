@@ -167,14 +167,7 @@ for day,shifts in sorted(by_day.items()):
                 stats['notice_bid'].add((str(wave),key(wave,pickup_bin(n['pickup_m']),band(t))),int(matched))
                 if matched and n['price']>0:samples['notice_markup'].add(str(wave),b['bid_price']/n['price'])
     print('fitted day',day+1,flush=True)
-# Multinomial logit on reconstructed historical choice sets.
-beta=[0.]*4
-for iteration in range(42):
-    gradient=[0.]*4
-    for al,j in choice_cases:
-        a=[sum(x*y for x,y in zip(v,beta)) for v in al];mx=max(a);p=[math.exp(x-mx) for x in a];total=sum(p)
-        for k in range(4):gradient[k]+=al[j][k]-sum(v[k]*w for v,w in zip(al,p))/total
-    for k in range(4):beta[k]+=.14*(gradient[k]/max(1,len(choice_cases))-.003*beta[k])
+beta=train_choice(choice_cases)
 counts['choice_sets']=len(choice_cases)
 counts['training_shifts']=len(cohort)
 model=dict(stats={k:dict(v) for k,v in stats.items()},samples={k:dict(v) for k,v in samples.items()},
